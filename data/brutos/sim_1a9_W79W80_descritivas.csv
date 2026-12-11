@@ -1,0 +1,2497 @@
+ano,cat,n,var,cid
+2000,Masc,22,Sexo,W79
+2001,Masc,25,Sexo,W79
+2002,Masc,28,Sexo,W79
+2003,Masc,23,Sexo,W79
+2004,Masc,17,Sexo,W79
+2005,Masc,25,Sexo,W79
+2006,Masc,32,Sexo,W79
+2007,Masc,20,Sexo,W79
+2008,Masc,23,Sexo,W79
+2009,Masc,16,Sexo,W79
+2010,Masc,23,Sexo,W79
+2011,Masc,32,Sexo,W79
+2012,Masc,27,Sexo,W79
+2013,Masc,24,Sexo,W79
+2014,Masc,29,Sexo,W79
+2015,Masc,21,Sexo,W79
+2016,Masc,30,Sexo,W79
+2017,Masc,27,Sexo,W79
+2018,Masc,14,Sexo,W79
+2019,Masc,23,Sexo,W79
+2020,Masc,22,Sexo,W79
+2021,Masc,32,Sexo,W79
+2022,Masc,28,Sexo,W79
+2023,Masc,33,Sexo,W79
+2024,Masc,52,Sexo,W79
+2025,Masc,50,Sexo,W79
+2000,Fem,12,Sexo,W79
+2001,Fem,9,Sexo,W79
+2002,Fem,10,Sexo,W79
+2003,Fem,12,Sexo,W79
+2004,Fem,9,Sexo,W79
+2005,Fem,16,Sexo,W79
+2006,Fem,19,Sexo,W79
+2007,Fem,12,Sexo,W79
+2008,Fem,21,Sexo,W79
+2009,Fem,13,Sexo,W79
+2010,Fem,11,Sexo,W79
+2011,Fem,10,Sexo,W79
+2012,Fem,13,Sexo,W79
+2013,Fem,17,Sexo,W79
+2014,Fem,12,Sexo,W79
+2015,Fem,10,Sexo,W79
+2016,Fem,15,Sexo,W79
+2017,Fem,9,Sexo,W79
+2018,Fem,13,Sexo,W79
+2019,Fem,14,Sexo,W79
+2020,Fem,10,Sexo,W79
+2021,Fem,13,Sexo,W79
+2022,Fem,18,Sexo,W79
+2023,Fem,43,Sexo,W79
+2024,Fem,45,Sexo,W79
+2025,Fem,31,Sexo,W79
+2000,Masc,24,Sexo,W80
+2001,Masc,19,Sexo,W80
+2002,Masc,27,Sexo,W80
+2003,Masc,23,Sexo,W80
+2004,Masc,18,Sexo,W80
+2005,Masc,19,Sexo,W80
+2006,Masc,17,Sexo,W80
+2007,Masc,16,Sexo,W80
+2008,Masc,13,Sexo,W80
+2009,Masc,11,Sexo,W80
+2010,Masc,9,Sexo,W80
+2011,Masc,9,Sexo,W80
+2012,Masc,8,Sexo,W80
+2013,Masc,15,Sexo,W80
+2014,Masc,6,Sexo,W80
+2015,Masc,18,Sexo,W80
+2016,Masc,13,Sexo,W80
+2017,Masc,12,Sexo,W80
+2018,Masc,11,Sexo,W80
+2019,Masc,14,Sexo,W80
+2020,Masc,11,Sexo,W80
+2021,Masc,14,Sexo,W80
+2022,Masc,14,Sexo,W80
+2023,Masc,7,Sexo,W80
+2024,Masc,5,Sexo,W80
+2025,Masc,12,Sexo,W80
+2000,Fem,10,Sexo,W80
+2001,Fem,7,Sexo,W80
+2002,Fem,11,Sexo,W80
+2003,Fem,5,Sexo,W80
+2004,Fem,14,Sexo,W80
+2005,Fem,9,Sexo,W80
+2006,Fem,11,Sexo,W80
+2007,Fem,10,Sexo,W80
+2008,Fem,11,Sexo,W80
+2009,Fem,11,Sexo,W80
+2010,Fem,6,Sexo,W80
+2011,Fem,5,Sexo,W80
+2012,Fem,5,Sexo,W80
+2013,Fem,12,Sexo,W80
+2014,Fem,8,Sexo,W80
+2015,Fem,6,Sexo,W80
+2016,Fem,5,Sexo,W80
+2017,Fem,2,Sexo,W80
+2018,Fem,7,Sexo,W80
+2019,Fem,7,Sexo,W80
+2020,Fem,2,Sexo,W80
+2021,Fem,8,Sexo,W80
+2022,Fem,6,Sexo,W80
+2023,Fem,11,Sexo,W80
+2024,Fem,4,Sexo,W80
+2025,Fem,10,Sexo,W80
+2000,Hospital,18,Local_ocorrência,W79
+2001,Hospital,20,Local_ocorrência,W79
+2002,Hospital,22,Local_ocorrência,W79
+2003,Hospital,21,Local_ocorrência,W79
+2004,Hospital,16,Local_ocorrência,W79
+2005,Hospital,23,Local_ocorrência,W79
+2006,Hospital,31,Local_ocorrência,W79
+2007,Hospital,18,Local_ocorrência,W79
+2008,Hospital,25,Local_ocorrência,W79
+2009,Hospital,13,Local_ocorrência,W79
+2010,Hospital,21,Local_ocorrência,W79
+2011,Hospital,18,Local_ocorrência,W79
+2012,Hospital,19,Local_ocorrência,W79
+2013,Hospital,24,Local_ocorrência,W79
+2014,Hospital,23,Local_ocorrência,W79
+2015,Hospital,15,Local_ocorrência,W79
+2016,Hospital,23,Local_ocorrência,W79
+2017,Hospital,22,Local_ocorrência,W79
+2018,Hospital,17,Local_ocorrência,W79
+2019,Hospital,18,Local_ocorrência,W79
+2020,Hospital,17,Local_ocorrência,W79
+2021,Hospital,22,Local_ocorrência,W79
+2022,Hospital,23,Local_ocorrência,W79
+2023,Hospital,41,Local_ocorrência,W79
+2024,Hospital,50,Local_ocorrência,W79
+2025,Hospital,44,Local_ocorrência,W79
+2000,Outro estabelecimento de saúde,0,Local_ocorrência,W79
+2001,Outro estabelecimento de saúde,1,Local_ocorrência,W79
+2002,Outro estabelecimento de saúde,3,Local_ocorrência,W79
+2003,Outro estabelecimento de saúde,3,Local_ocorrência,W79
+2004,Outro estabelecimento de saúde,2,Local_ocorrência,W79
+2005,Outro estabelecimento de saúde,0,Local_ocorrência,W79
+2006,Outro estabelecimento de saúde,4,Local_ocorrência,W79
+2007,Outro estabelecimento de saúde,5,Local_ocorrência,W79
+2008,Outro estabelecimento de saúde,1,Local_ocorrência,W79
+2009,Outro estabelecimento de saúde,5,Local_ocorrência,W79
+2010,Outro estabelecimento de saúde,2,Local_ocorrência,W79
+2011,Outro estabelecimento de saúde,5,Local_ocorrência,W79
+2012,Outro estabelecimento de saúde,3,Local_ocorrência,W79
+2013,Outro estabelecimento de saúde,4,Local_ocorrência,W79
+2014,Outro estabelecimento de saúde,4,Local_ocorrência,W79
+2015,Outro estabelecimento de saúde,5,Local_ocorrência,W79
+2016,Outro estabelecimento de saúde,7,Local_ocorrência,W79
+2017,Outro estabelecimento de saúde,4,Local_ocorrência,W79
+2018,Outro estabelecimento de saúde,2,Local_ocorrência,W79
+2019,Outro estabelecimento de saúde,8,Local_ocorrência,W79
+2020,Outro estabelecimento de saúde,2,Local_ocorrência,W79
+2021,Outro estabelecimento de saúde,6,Local_ocorrência,W79
+2022,Outro estabelecimento de saúde,6,Local_ocorrência,W79
+2023,Outro estabelecimento de saúde,11,Local_ocorrência,W79
+2024,Outro estabelecimento de saúde,17,Local_ocorrência,W79
+2025,Outro estabelecimento de saúde,17,Local_ocorrência,W79
+2000,Domicílio,12,Local_ocorrência,W79
+2001,Domicílio,8,Local_ocorrência,W79
+2002,Domicílio,9,Local_ocorrência,W79
+2003,Domicílio,8,Local_ocorrência,W79
+2004,Domicílio,4,Local_ocorrência,W79
+2005,Domicílio,13,Local_ocorrência,W79
+2006,Domicílio,11,Local_ocorrência,W79
+2007,Domicílio,7,Local_ocorrência,W79
+2008,Domicílio,11,Local_ocorrência,W79
+2009,Domicílio,8,Local_ocorrência,W79
+2010,Domicílio,7,Local_ocorrência,W79
+2011,Domicílio,13,Local_ocorrência,W79
+2012,Domicílio,11,Local_ocorrência,W79
+2013,Domicílio,9,Local_ocorrência,W79
+2014,Domicílio,8,Local_ocorrência,W79
+2015,Domicílio,9,Local_ocorrência,W79
+2016,Domicílio,8,Local_ocorrência,W79
+2017,Domicílio,6,Local_ocorrência,W79
+2018,Domicílio,4,Local_ocorrência,W79
+2019,Domicílio,8,Local_ocorrência,W79
+2020,Domicílio,9,Local_ocorrência,W79
+2021,Domicílio,12,Local_ocorrência,W79
+2022,Domicílio,15,Local_ocorrência,W79
+2023,Domicílio,18,Local_ocorrência,W79
+2024,Domicílio,18,Local_ocorrência,W79
+2025,Domicílio,10,Local_ocorrência,W79
+2000,Via pública,1,Local_ocorrência,W79
+2001,Via pública,1,Local_ocorrência,W79
+2002,Via pública,1,Local_ocorrência,W79
+2003,Via pública,1,Local_ocorrência,W79
+2004,Via pública,2,Local_ocorrência,W79
+2005,Via pública,2,Local_ocorrência,W79
+2006,Via pública,2,Local_ocorrência,W79
+2007,Via pública,0,Local_ocorrência,W79
+2008,Via pública,1,Local_ocorrência,W79
+2009,Via pública,3,Local_ocorrência,W79
+2010,Via pública,0,Local_ocorrência,W79
+2011,Via pública,4,Local_ocorrência,W79
+2012,Via pública,5,Local_ocorrência,W79
+2013,Via pública,2,Local_ocorrência,W79
+2014,Via pública,1,Local_ocorrência,W79
+2015,Via pública,1,Local_ocorrência,W79
+2016,Via pública,2,Local_ocorrência,W79
+2017,Via pública,3,Local_ocorrência,W79
+2018,Via pública,0,Local_ocorrência,W79
+2019,Via pública,0,Local_ocorrência,W79
+2020,Via pública,2,Local_ocorrência,W79
+2021,Via pública,0,Local_ocorrência,W79
+2022,Via pública,1,Local_ocorrência,W79
+2023,Via pública,2,Local_ocorrência,W79
+2024,Via pública,1,Local_ocorrência,W79
+2025,Via pública,1,Local_ocorrência,W79
+2000,Outros,3,Local_ocorrência,W79
+2001,Outros,3,Local_ocorrência,W79
+2002,Outros,3,Local_ocorrência,W79
+2003,Outros,2,Local_ocorrência,W79
+2004,Outros,1,Local_ocorrência,W79
+2005,Outros,3,Local_ocorrência,W79
+2006,Outros,2,Local_ocorrência,W79
+2007,Outros,2,Local_ocorrência,W79
+2008,Outros,6,Local_ocorrência,W79
+2009,Outros,0,Local_ocorrência,W79
+2010,Outros,4,Local_ocorrência,W79
+2011,Outros,1,Local_ocorrência,W79
+2012,Outros,2,Local_ocorrência,W79
+2013,Outros,1,Local_ocorrência,W79
+2014,Outros,4,Local_ocorrência,W79
+2015,Outros,1,Local_ocorrência,W79
+2016,Outros,5,Local_ocorrência,W79
+2017,Outros,1,Local_ocorrência,W79
+2018,Outros,2,Local_ocorrência,W79
+2019,Outros,3,Local_ocorrência,W79
+2020,Outros,2,Local_ocorrência,W79
+2021,Outros,5,Local_ocorrência,W79
+2022,Outros,0,Local_ocorrência,W79
+2023,Outros,4,Local_ocorrência,W79
+2024,Outros,11,Local_ocorrência,W79
+2025,Outros,9,Local_ocorrência,W79
+2000,Ignorado,0,Local_ocorrência,W79
+2001,Ignorado,1,Local_ocorrência,W79
+2002,Ignorado,0,Local_ocorrência,W79
+2003,Ignorado,0,Local_ocorrência,W79
+2004,Ignorado,1,Local_ocorrência,W79
+2005,Ignorado,0,Local_ocorrência,W79
+2006,Ignorado,1,Local_ocorrência,W79
+2007,Ignorado,0,Local_ocorrência,W79
+2008,Ignorado,0,Local_ocorrência,W79
+2009,Ignorado,0,Local_ocorrência,W79
+2010,Ignorado,0,Local_ocorrência,W79
+2011,Ignorado,1,Local_ocorrência,W79
+2012,Ignorado,0,Local_ocorrência,W79
+2013,Ignorado,1,Local_ocorrência,W79
+2014,Ignorado,1,Local_ocorrência,W79
+2015,Ignorado,0,Local_ocorrência,W79
+2016,Ignorado,0,Local_ocorrência,W79
+2017,Ignorado,0,Local_ocorrência,W79
+2018,Ignorado,2,Local_ocorrência,W79
+2019,Ignorado,0,Local_ocorrência,W79
+2020,Ignorado,0,Local_ocorrência,W79
+2021,Ignorado,0,Local_ocorrência,W79
+2022,Ignorado,1,Local_ocorrência,W79
+2023,Ignorado,0,Local_ocorrência,W79
+2024,Ignorado,0,Local_ocorrência,W79
+2025,Ignorado,0,Local_ocorrência,W79
+2000,Hospital,27,Local_ocorrência,W80
+2001,Hospital,17,Local_ocorrência,W80
+2002,Hospital,21,Local_ocorrência,W80
+2003,Hospital,17,Local_ocorrência,W80
+2004,Hospital,22,Local_ocorrência,W80
+2005,Hospital,20,Local_ocorrência,W80
+2006,Hospital,13,Local_ocorrência,W80
+2007,Hospital,14,Local_ocorrência,W80
+2008,Hospital,14,Local_ocorrência,W80
+2009,Hospital,12,Local_ocorrência,W80
+2010,Hospital,8,Local_ocorrência,W80
+2011,Hospital,9,Local_ocorrência,W80
+2012,Hospital,7,Local_ocorrência,W80
+2013,Hospital,22,Local_ocorrência,W80
+2014,Hospital,9,Local_ocorrência,W80
+2015,Hospital,15,Local_ocorrência,W80
+2016,Hospital,10,Local_ocorrência,W80
+2017,Hospital,11,Local_ocorrência,W80
+2018,Hospital,11,Local_ocorrência,W80
+2019,Hospital,14,Local_ocorrência,W80
+2020,Hospital,5,Local_ocorrência,W80
+2021,Hospital,15,Local_ocorrência,W80
+2022,Hospital,15,Local_ocorrência,W80
+2023,Hospital,11,Local_ocorrência,W80
+2024,Hospital,7,Local_ocorrência,W80
+2025,Hospital,7,Local_ocorrência,W80
+2000,Outro estabelecimento de saúde,1,Local_ocorrência,W80
+2001,Outro estabelecimento de saúde,1,Local_ocorrência,W80
+2002,Outro estabelecimento de saúde,0,Local_ocorrência,W80
+2003,Outro estabelecimento de saúde,0,Local_ocorrência,W80
+2004,Outro estabelecimento de saúde,2,Local_ocorrência,W80
+2005,Outro estabelecimento de saúde,2,Local_ocorrência,W80
+2006,Outro estabelecimento de saúde,1,Local_ocorrência,W80
+2007,Outro estabelecimento de saúde,3,Local_ocorrência,W80
+2008,Outro estabelecimento de saúde,2,Local_ocorrência,W80
+2009,Outro estabelecimento de saúde,3,Local_ocorrência,W80
+2010,Outro estabelecimento de saúde,0,Local_ocorrência,W80
+2011,Outro estabelecimento de saúde,1,Local_ocorrência,W80
+2012,Outro estabelecimento de saúde,1,Local_ocorrência,W80
+2013,Outro estabelecimento de saúde,1,Local_ocorrência,W80
+2014,Outro estabelecimento de saúde,1,Local_ocorrência,W80
+2015,Outro estabelecimento de saúde,2,Local_ocorrência,W80
+2016,Outro estabelecimento de saúde,4,Local_ocorrência,W80
+2017,Outro estabelecimento de saúde,2,Local_ocorrência,W80
+2018,Outro estabelecimento de saúde,1,Local_ocorrência,W80
+2019,Outro estabelecimento de saúde,2,Local_ocorrência,W80
+2020,Outro estabelecimento de saúde,3,Local_ocorrência,W80
+2021,Outro estabelecimento de saúde,2,Local_ocorrência,W80
+2022,Outro estabelecimento de saúde,2,Local_ocorrência,W80
+2023,Outro estabelecimento de saúde,3,Local_ocorrência,W80
+2024,Outro estabelecimento de saúde,1,Local_ocorrência,W80
+2025,Outro estabelecimento de saúde,6,Local_ocorrência,W80
+2000,Domicílio,4,Local_ocorrência,W80
+2001,Domicílio,5,Local_ocorrência,W80
+2002,Domicílio,9,Local_ocorrência,W80
+2003,Domicílio,8,Local_ocorrência,W80
+2004,Domicílio,6,Local_ocorrência,W80
+2005,Domicílio,5,Local_ocorrência,W80
+2006,Domicílio,11,Local_ocorrência,W80
+2007,Domicílio,5,Local_ocorrência,W80
+2008,Domicílio,3,Local_ocorrência,W80
+2009,Domicílio,3,Local_ocorrência,W80
+2010,Domicílio,4,Local_ocorrência,W80
+2011,Domicílio,1,Local_ocorrência,W80
+2012,Domicílio,5,Local_ocorrência,W80
+2013,Domicílio,2,Local_ocorrência,W80
+2014,Domicílio,3,Local_ocorrência,W80
+2015,Domicílio,6,Local_ocorrência,W80
+2016,Domicílio,3,Local_ocorrência,W80
+2017,Domicílio,1,Local_ocorrência,W80
+2018,Domicílio,3,Local_ocorrência,W80
+2019,Domicílio,5,Local_ocorrência,W80
+2020,Domicílio,5,Local_ocorrência,W80
+2021,Domicílio,4,Local_ocorrência,W80
+2022,Domicílio,2,Local_ocorrência,W80
+2023,Domicílio,3,Local_ocorrência,W80
+2024,Domicílio,1,Local_ocorrência,W80
+2025,Domicílio,3,Local_ocorrência,W80
+2000,Via pública,1,Local_ocorrência,W80
+2001,Via pública,2,Local_ocorrência,W80
+2002,Via pública,1,Local_ocorrência,W80
+2003,Via pública,0,Local_ocorrência,W80
+2004,Via pública,1,Local_ocorrência,W80
+2005,Via pública,1,Local_ocorrência,W80
+2006,Via pública,2,Local_ocorrência,W80
+2007,Via pública,0,Local_ocorrência,W80
+2008,Via pública,3,Local_ocorrência,W80
+2009,Via pública,1,Local_ocorrência,W80
+2010,Via pública,1,Local_ocorrência,W80
+2011,Via pública,0,Local_ocorrência,W80
+2012,Via pública,0,Local_ocorrência,W80
+2013,Via pública,1,Local_ocorrência,W80
+2014,Via pública,0,Local_ocorrência,W80
+2015,Via pública,1,Local_ocorrência,W80
+2016,Via pública,0,Local_ocorrência,W80
+2017,Via pública,0,Local_ocorrência,W80
+2018,Via pública,0,Local_ocorrência,W80
+2019,Via pública,0,Local_ocorrência,W80
+2020,Via pública,0,Local_ocorrência,W80
+2021,Via pública,1,Local_ocorrência,W80
+2022,Via pública,1,Local_ocorrência,W80
+2023,Via pública,0,Local_ocorrência,W80
+2024,Via pública,0,Local_ocorrência,W80
+2025,Via pública,0,Local_ocorrência,W80
+2000,Outros,1,Local_ocorrência,W80
+2001,Outros,1,Local_ocorrência,W80
+2002,Outros,6,Local_ocorrência,W80
+2003,Outros,3,Local_ocorrência,W80
+2004,Outros,1,Local_ocorrência,W80
+2005,Outros,0,Local_ocorrência,W80
+2006,Outros,1,Local_ocorrência,W80
+2007,Outros,3,Local_ocorrência,W80
+2008,Outros,2,Local_ocorrência,W80
+2009,Outros,3,Local_ocorrência,W80
+2010,Outros,1,Local_ocorrência,W80
+2011,Outros,3,Local_ocorrência,W80
+2012,Outros,0,Local_ocorrência,W80
+2013,Outros,1,Local_ocorrência,W80
+2014,Outros,1,Local_ocorrência,W80
+2015,Outros,0,Local_ocorrência,W80
+2016,Outros,1,Local_ocorrência,W80
+2017,Outros,0,Local_ocorrência,W80
+2018,Outros,3,Local_ocorrência,W80
+2019,Outros,0,Local_ocorrência,W80
+2020,Outros,0,Local_ocorrência,W80
+2021,Outros,0,Local_ocorrência,W80
+2022,Outros,0,Local_ocorrência,W80
+2023,Outros,1,Local_ocorrência,W80
+2024,Outros,0,Local_ocorrência,W80
+2025,Outros,6,Local_ocorrência,W80
+2000,Ignorado,0,Local_ocorrência,W80
+2001,Ignorado,0,Local_ocorrência,W80
+2002,Ignorado,1,Local_ocorrência,W80
+2003,Ignorado,0,Local_ocorrência,W80
+2004,Ignorado,0,Local_ocorrência,W80
+2005,Ignorado,0,Local_ocorrência,W80
+2006,Ignorado,0,Local_ocorrência,W80
+2007,Ignorado,1,Local_ocorrência,W80
+2008,Ignorado,0,Local_ocorrência,W80
+2009,Ignorado,0,Local_ocorrência,W80
+2010,Ignorado,1,Local_ocorrência,W80
+2011,Ignorado,0,Local_ocorrência,W80
+2012,Ignorado,0,Local_ocorrência,W80
+2013,Ignorado,0,Local_ocorrência,W80
+2014,Ignorado,0,Local_ocorrência,W80
+2015,Ignorado,0,Local_ocorrência,W80
+2016,Ignorado,0,Local_ocorrência,W80
+2017,Ignorado,0,Local_ocorrência,W80
+2018,Ignorado,0,Local_ocorrência,W80
+2019,Ignorado,0,Local_ocorrência,W80
+2020,Ignorado,0,Local_ocorrência,W80
+2021,Ignorado,0,Local_ocorrência,W80
+2022,Ignorado,0,Local_ocorrência,W80
+2023,Ignorado,0,Local_ocorrência,W80
+2024,Ignorado,0,Local_ocorrência,W80
+2025,Ignorado,0,Local_ocorrência,W80
+2000,Branca,16,Cor/raça,W79
+2001,Branca,16,Cor/raça,W79
+2002,Branca,19,Cor/raça,W79
+2003,Branca,25,Cor/raça,W79
+2004,Branca,15,Cor/raça,W79
+2005,Branca,24,Cor/raça,W79
+2006,Branca,26,Cor/raça,W79
+2007,Branca,17,Cor/raça,W79
+2008,Branca,22,Cor/raça,W79
+2009,Branca,11,Cor/raça,W79
+2010,Branca,15,Cor/raça,W79
+2011,Branca,17,Cor/raça,W79
+2012,Branca,21,Cor/raça,W79
+2013,Branca,18,Cor/raça,W79
+2014,Branca,19,Cor/raça,W79
+2015,Branca,13,Cor/raça,W79
+2016,Branca,17,Cor/raça,W79
+2017,Branca,18,Cor/raça,W79
+2018,Branca,8,Cor/raça,W79
+2019,Branca,15,Cor/raça,W79
+2020,Branca,13,Cor/raça,W79
+2021,Branca,18,Cor/raça,W79
+2022,Branca,19,Cor/raça,W79
+2023,Branca,32,Cor/raça,W79
+2024,Branca,39,Cor/raça,W79
+2025,Branca,35,Cor/raça,W79
+2000,Preta,1,Cor/raça,W79
+2001,Preta,3,Cor/raça,W79
+2002,Preta,0,Cor/raça,W79
+2003,Preta,1,Cor/raça,W79
+2004,Preta,1,Cor/raça,W79
+2005,Preta,1,Cor/raça,W79
+2006,Preta,1,Cor/raça,W79
+2007,Preta,0,Cor/raça,W79
+2008,Preta,0,Cor/raça,W79
+2009,Preta,0,Cor/raça,W79
+2010,Preta,0,Cor/raça,W79
+2011,Preta,0,Cor/raça,W79
+2012,Preta,1,Cor/raça,W79
+2013,Preta,3,Cor/raça,W79
+2014,Preta,1,Cor/raça,W79
+2015,Preta,1,Cor/raça,W79
+2016,Preta,0,Cor/raça,W79
+2017,Preta,2,Cor/raça,W79
+2018,Preta,0,Cor/raça,W79
+2019,Preta,3,Cor/raça,W79
+2020,Preta,0,Cor/raça,W79
+2021,Preta,1,Cor/raça,W79
+2022,Preta,1,Cor/raça,W79
+2023,Preta,3,Cor/raça,W79
+2024,Preta,1,Cor/raça,W79
+2025,Preta,4,Cor/raça,W79
+2000,Amarela,0,Cor/raça,W79
+2001,Amarela,0,Cor/raça,W79
+2002,Amarela,0,Cor/raça,W79
+2003,Amarela,0,Cor/raça,W79
+2004,Amarela,0,Cor/raça,W79
+2005,Amarela,0,Cor/raça,W79
+2006,Amarela,0,Cor/raça,W79
+2007,Amarela,0,Cor/raça,W79
+2008,Amarela,0,Cor/raça,W79
+2009,Amarela,0,Cor/raça,W79
+2010,Amarela,0,Cor/raça,W79
+2011,Amarela,0,Cor/raça,W79
+2012,Amarela,0,Cor/raça,W79
+2013,Amarela,1,Cor/raça,W79
+2014,Amarela,0,Cor/raça,W79
+2015,Amarela,1,Cor/raça,W79
+2016,Amarela,0,Cor/raça,W79
+2017,Amarela,0,Cor/raça,W79
+2018,Amarela,1,Cor/raça,W79
+2019,Amarela,0,Cor/raça,W79
+2020,Amarela,0,Cor/raça,W79
+2021,Amarela,0,Cor/raça,W79
+2022,Amarela,1,Cor/raça,W79
+2023,Amarela,0,Cor/raça,W79
+2024,Amarela,0,Cor/raça,W79
+2025,Amarela,0,Cor/raça,W79
+2000,Parda,12,Cor/raça,W79
+2001,Parda,11,Cor/raça,W79
+2002,Parda,13,Cor/raça,W79
+2003,Parda,7,Cor/raça,W79
+2004,Parda,8,Cor/raça,W79
+2005,Parda,13,Cor/raça,W79
+2006,Parda,21,Cor/raça,W79
+2007,Parda,10,Cor/raça,W79
+2008,Parda,21,Cor/raça,W79
+2009,Parda,15,Cor/raça,W79
+2010,Parda,15,Cor/raça,W79
+2011,Parda,21,Cor/raça,W79
+2012,Parda,14,Cor/raça,W79
+2013,Parda,14,Cor/raça,W79
+2014,Parda,21,Cor/raça,W79
+2015,Parda,14,Cor/raça,W79
+2016,Parda,25,Cor/raça,W79
+2017,Parda,15,Cor/raça,W79
+2018,Parda,18,Cor/raça,W79
+2019,Parda,18,Cor/raça,W79
+2020,Parda,19,Cor/raça,W79
+2021,Parda,22,Cor/raça,W79
+2022,Parda,20,Cor/raça,W79
+2023,Parda,38,Cor/raça,W79
+2024,Parda,55,Cor/raça,W79
+2025,Parda,39,Cor/raça,W79
+2000,Indígena,0,Cor/raça,W79
+2001,Indígena,2,Cor/raça,W79
+2002,Indígena,0,Cor/raça,W79
+2003,Indígena,0,Cor/raça,W79
+2004,Indígena,1,Cor/raça,W79
+2005,Indígena,2,Cor/raça,W79
+2006,Indígena,1,Cor/raça,W79
+2007,Indígena,2,Cor/raça,W79
+2008,Indígena,0,Cor/raça,W79
+2009,Indígena,0,Cor/raça,W79
+2010,Indígena,0,Cor/raça,W79
+2011,Indígena,2,Cor/raça,W79
+2012,Indígena,1,Cor/raça,W79
+2013,Indígena,1,Cor/raça,W79
+2014,Indígena,0,Cor/raça,W79
+2015,Indígena,1,Cor/raça,W79
+2016,Indígena,3,Cor/raça,W79
+2017,Indígena,1,Cor/raça,W79
+2018,Indígena,0,Cor/raça,W79
+2019,Indígena,0,Cor/raça,W79
+2020,Indígena,0,Cor/raça,W79
+2021,Indígena,4,Cor/raça,W79
+2022,Indígena,3,Cor/raça,W79
+2023,Indígena,0,Cor/raça,W79
+2024,Indígena,1,Cor/raça,W79
+2025,Indígena,1,Cor/raça,W79
+2000,Ignorado,5,Cor/raça,W79
+2001,Ignorado,2,Cor/raça,W79
+2002,Ignorado,6,Cor/raça,W79
+2003,Ignorado,2,Cor/raça,W79
+2004,Ignorado,1,Cor/raça,W79
+2005,Ignorado,1,Cor/raça,W79
+2006,Ignorado,2,Cor/raça,W79
+2007,Ignorado,3,Cor/raça,W79
+2008,Ignorado,1,Cor/raça,W79
+2009,Ignorado,3,Cor/raça,W79
+2010,Ignorado,4,Cor/raça,W79
+2011,Ignorado,2,Cor/raça,W79
+2012,Ignorado,3,Cor/raça,W79
+2013,Ignorado,4,Cor/raça,W79
+2014,Ignorado,0,Cor/raça,W79
+2015,Ignorado,1,Cor/raça,W79
+2016,Ignorado,0,Cor/raça,W79
+2017,Ignorado,0,Cor/raça,W79
+2018,Ignorado,0,Cor/raça,W79
+2019,Ignorado,1,Cor/raça,W79
+2020,Ignorado,0,Cor/raça,W79
+2021,Ignorado,0,Cor/raça,W79
+2022,Ignorado,2,Cor/raça,W79
+2023,Ignorado,3,Cor/raça,W79
+2024,Ignorado,1,Cor/raça,W79
+2025,Ignorado,2,Cor/raça,W79
+2000,Branca,14,Cor/raça,W80
+2001,Branca,14,Cor/raça,W80
+2002,Branca,22,Cor/raça,W80
+2003,Branca,13,Cor/raça,W80
+2004,Branca,15,Cor/raça,W80
+2005,Branca,17,Cor/raça,W80
+2006,Branca,8,Cor/raça,W80
+2007,Branca,9,Cor/raça,W80
+2008,Branca,10,Cor/raça,W80
+2009,Branca,9,Cor/raça,W80
+2010,Branca,2,Cor/raça,W80
+2011,Branca,4,Cor/raça,W80
+2012,Branca,2,Cor/raça,W80
+2013,Branca,12,Cor/raça,W80
+2014,Branca,7,Cor/raça,W80
+2015,Branca,12,Cor/raça,W80
+2016,Branca,6,Cor/raça,W80
+2017,Branca,7,Cor/raça,W80
+2018,Branca,10,Cor/raça,W80
+2019,Branca,10,Cor/raça,W80
+2020,Branca,4,Cor/raça,W80
+2021,Branca,8,Cor/raça,W80
+2022,Branca,12,Cor/raça,W80
+2023,Branca,5,Cor/raça,W80
+2024,Branca,2,Cor/raça,W80
+2025,Branca,9,Cor/raça,W80
+2000,Preta,2,Cor/raça,W80
+2001,Preta,3,Cor/raça,W80
+2002,Preta,0,Cor/raça,W80
+2003,Preta,0,Cor/raça,W80
+2004,Preta,1,Cor/raça,W80
+2005,Preta,0,Cor/raça,W80
+2006,Preta,0,Cor/raça,W80
+2007,Preta,0,Cor/raça,W80
+2008,Preta,1,Cor/raça,W80
+2009,Preta,0,Cor/raça,W80
+2010,Preta,2,Cor/raça,W80
+2011,Preta,0,Cor/raça,W80
+2012,Preta,0,Cor/raça,W80
+2013,Preta,0,Cor/raça,W80
+2014,Preta,1,Cor/raça,W80
+2015,Preta,0,Cor/raça,W80
+2016,Preta,0,Cor/raça,W80
+2017,Preta,0,Cor/raça,W80
+2018,Preta,0,Cor/raça,W80
+2019,Preta,0,Cor/raça,W80
+2020,Preta,0,Cor/raça,W80
+2021,Preta,1,Cor/raça,W80
+2022,Preta,1,Cor/raça,W80
+2023,Preta,0,Cor/raça,W80
+2024,Preta,2,Cor/raça,W80
+2025,Preta,1,Cor/raça,W80
+2000,Amarela,1,Cor/raça,W80
+2001,Amarela,0,Cor/raça,W80
+2002,Amarela,0,Cor/raça,W80
+2003,Amarela,0,Cor/raça,W80
+2004,Amarela,0,Cor/raça,W80
+2005,Amarela,0,Cor/raça,W80
+2006,Amarela,0,Cor/raça,W80
+2007,Amarela,0,Cor/raça,W80
+2008,Amarela,0,Cor/raça,W80
+2009,Amarela,0,Cor/raça,W80
+2010,Amarela,0,Cor/raça,W80
+2011,Amarela,0,Cor/raça,W80
+2012,Amarela,0,Cor/raça,W80
+2013,Amarela,0,Cor/raça,W80
+2014,Amarela,0,Cor/raça,W80
+2015,Amarela,0,Cor/raça,W80
+2016,Amarela,0,Cor/raça,W80
+2017,Amarela,0,Cor/raça,W80
+2018,Amarela,0,Cor/raça,W80
+2019,Amarela,0,Cor/raça,W80
+2020,Amarela,0,Cor/raça,W80
+2021,Amarela,1,Cor/raça,W80
+2022,Amarela,0,Cor/raça,W80
+2023,Amarela,0,Cor/raça,W80
+2024,Amarela,0,Cor/raça,W80
+2025,Amarela,0,Cor/raça,W80
+2000,Parda,12,Cor/raça,W80
+2001,Parda,8,Cor/raça,W80
+2002,Parda,12,Cor/raça,W80
+2003,Parda,12,Cor/raça,W80
+2004,Parda,11,Cor/raça,W80
+2005,Parda,9,Cor/raça,W80
+2006,Parda,20,Cor/raça,W80
+2007,Parda,15,Cor/raça,W80
+2008,Parda,10,Cor/raça,W80
+2009,Parda,9,Cor/raça,W80
+2010,Parda,9,Cor/raça,W80
+2011,Parda,7,Cor/raça,W80
+2012,Parda,10,Cor/raça,W80
+2013,Parda,11,Cor/raça,W80
+2014,Parda,5,Cor/raça,W80
+2015,Parda,8,Cor/raça,W80
+2016,Parda,12,Cor/raça,W80
+2017,Parda,6,Cor/raça,W80
+2018,Parda,8,Cor/raça,W80
+2019,Parda,10,Cor/raça,W80
+2020,Parda,6,Cor/raça,W80
+2021,Parda,12,Cor/raça,W80
+2022,Parda,7,Cor/raça,W80
+2023,Parda,13,Cor/raça,W80
+2024,Parda,3,Cor/raça,W80
+2025,Parda,10,Cor/raça,W80
+2000,Indígena,0,Cor/raça,W80
+2001,Indígena,0,Cor/raça,W80
+2002,Indígena,0,Cor/raça,W80
+2003,Indígena,1,Cor/raça,W80
+2004,Indígena,2,Cor/raça,W80
+2005,Indígena,0,Cor/raça,W80
+2006,Indígena,0,Cor/raça,W80
+2007,Indígena,0,Cor/raça,W80
+2008,Indígena,0,Cor/raça,W80
+2009,Indígena,0,Cor/raça,W80
+2010,Indígena,0,Cor/raça,W80
+2011,Indígena,0,Cor/raça,W80
+2012,Indígena,0,Cor/raça,W80
+2013,Indígena,3,Cor/raça,W80
+2014,Indígena,0,Cor/raça,W80
+2015,Indígena,2,Cor/raça,W80
+2016,Indígena,0,Cor/raça,W80
+2017,Indígena,1,Cor/raça,W80
+2018,Indígena,0,Cor/raça,W80
+2019,Indígena,0,Cor/raça,W80
+2020,Indígena,0,Cor/raça,W80
+2021,Indígena,0,Cor/raça,W80
+2022,Indígena,0,Cor/raça,W80
+2023,Indígena,0,Cor/raça,W80
+2024,Indígena,2,Cor/raça,W80
+2025,Indígena,1,Cor/raça,W80
+2000,Ignorado,5,Cor/raça,W80
+2001,Ignorado,1,Cor/raça,W80
+2002,Ignorado,4,Cor/raça,W80
+2003,Ignorado,2,Cor/raça,W80
+2004,Ignorado,3,Cor/raça,W80
+2005,Ignorado,2,Cor/raça,W80
+2006,Ignorado,0,Cor/raça,W80
+2007,Ignorado,2,Cor/raça,W80
+2008,Ignorado,3,Cor/raça,W80
+2009,Ignorado,4,Cor/raça,W80
+2010,Ignorado,2,Cor/raça,W80
+2011,Ignorado,3,Cor/raça,W80
+2012,Ignorado,1,Cor/raça,W80
+2013,Ignorado,1,Cor/raça,W80
+2014,Ignorado,1,Cor/raça,W80
+2015,Ignorado,2,Cor/raça,W80
+2016,Ignorado,0,Cor/raça,W80
+2017,Ignorado,0,Cor/raça,W80
+2018,Ignorado,0,Cor/raça,W80
+2019,Ignorado,1,Cor/raça,W80
+2020,Ignorado,3,Cor/raça,W80
+2021,Ignorado,0,Cor/raça,W80
+2022,Ignorado,0,Cor/raça,W80
+2023,Ignorado,0,Cor/raça,W80
+2024,Ignorado,0,Cor/raça,W80
+2025,Ignorado,1,Cor/raça,W80
+2000,1 a 4 anos,26,Faixa_Etária,W79
+2001,1 a 4 anos,30,Faixa_Etária,W79
+2002,1 a 4 anos,31,Faixa_Etária,W79
+2003,1 a 4 anos,31,Faixa_Etária,W79
+2004,1 a 4 anos,23,Faixa_Etária,W79
+2005,1 a 4 anos,34,Faixa_Etária,W79
+2006,1 a 4 anos,42,Faixa_Etária,W79
+2007,1 a 4 anos,29,Faixa_Etária,W79
+2008,1 a 4 anos,35,Faixa_Etária,W79
+2009,1 a 4 anos,23,Faixa_Etária,W79
+2010,1 a 4 anos,27,Faixa_Etária,W79
+2011,1 a 4 anos,32,Faixa_Etária,W79
+2012,1 a 4 anos,35,Faixa_Etária,W79
+2013,1 a 4 anos,36,Faixa_Etária,W79
+2014,1 a 4 anos,36,Faixa_Etária,W79
+2015,1 a 4 anos,23,Faixa_Etária,W79
+2016,1 a 4 anos,28,Faixa_Etária,W79
+2017,1 a 4 anos,29,Faixa_Etária,W79
+2018,1 a 4 anos,17,Faixa_Etária,W79
+2019,1 a 4 anos,31,Faixa_Etária,W79
+2020,1 a 4 anos,26,Faixa_Etária,W79
+2021,1 a 4 anos,32,Faixa_Etária,W79
+2022,1 a 4 anos,34,Faixa_Etária,W79
+2023,1 a 4 anos,63,Faixa_Etária,W79
+2024,1 a 4 anos,74,Faixa_Etária,W79
+2025,1 a 4 anos,67,Faixa_Etária,W79
+2000,5 a 9 anos,8,Faixa_Etária,W79
+2001,5 a 9 anos,4,Faixa_Etária,W79
+2002,5 a 9 anos,7,Faixa_Etária,W79
+2003,5 a 9 anos,4,Faixa_Etária,W79
+2004,5 a 9 anos,3,Faixa_Etária,W79
+2005,5 a 9 anos,7,Faixa_Etária,W79
+2006,5 a 9 anos,9,Faixa_Etária,W79
+2007,5 a 9 anos,3,Faixa_Etária,W79
+2008,5 a 9 anos,9,Faixa_Etária,W79
+2009,5 a 9 anos,6,Faixa_Etária,W79
+2010,5 a 9 anos,7,Faixa_Etária,W79
+2011,5 a 9 anos,10,Faixa_Etária,W79
+2012,5 a 9 anos,5,Faixa_Etária,W79
+2013,5 a 9 anos,5,Faixa_Etária,W79
+2014,5 a 9 anos,5,Faixa_Etária,W79
+2015,5 a 9 anos,8,Faixa_Etária,W79
+2016,5 a 9 anos,17,Faixa_Etária,W79
+2017,5 a 9 anos,7,Faixa_Etária,W79
+2018,5 a 9 anos,10,Faixa_Etária,W79
+2019,5 a 9 anos,6,Faixa_Etária,W79
+2020,5 a 9 anos,6,Faixa_Etária,W79
+2021,5 a 9 anos,13,Faixa_Etária,W79
+2022,5 a 9 anos,12,Faixa_Etária,W79
+2023,5 a 9 anos,13,Faixa_Etária,W79
+2024,5 a 9 anos,23,Faixa_Etária,W79
+2025,5 a 9 anos,14,Faixa_Etária,W79
+2000,1 a 4 anos,28,Faixa_Etária,W80
+2001,1 a 4 anos,20,Faixa_Etária,W80
+2002,1 a 4 anos,27,Faixa_Etária,W80
+2003,1 a 4 anos,24,Faixa_Etária,W80
+2004,1 a 4 anos,24,Faixa_Etária,W80
+2005,1 a 4 anos,23,Faixa_Etária,W80
+2006,1 a 4 anos,22,Faixa_Etária,W80
+2007,1 a 4 anos,21,Faixa_Etária,W80
+2008,1 a 4 anos,17,Faixa_Etária,W80
+2009,1 a 4 anos,14,Faixa_Etária,W80
+2010,1 a 4 anos,12,Faixa_Etária,W80
+2011,1 a 4 anos,12,Faixa_Etária,W80
+2012,1 a 4 anos,9,Faixa_Etária,W80
+2013,1 a 4 anos,23,Faixa_Etária,W80
+2014,1 a 4 anos,12,Faixa_Etária,W80
+2015,1 a 4 anos,18,Faixa_Etária,W80
+2016,1 a 4 anos,10,Faixa_Etária,W80
+2017,1 a 4 anos,11,Faixa_Etária,W80
+2018,1 a 4 anos,14,Faixa_Etária,W80
+2019,1 a 4 anos,13,Faixa_Etária,W80
+2020,1 a 4 anos,12,Faixa_Etária,W80
+2021,1 a 4 anos,18,Faixa_Etária,W80
+2022,1 a 4 anos,14,Faixa_Etária,W80
+2023,1 a 4 anos,12,Faixa_Etária,W80
+2024,1 a 4 anos,9,Faixa_Etária,W80
+2025,1 a 4 anos,17,Faixa_Etária,W80
+2000,5 a 9 anos,6,Faixa_Etária,W80
+2001,5 a 9 anos,6,Faixa_Etária,W80
+2002,5 a 9 anos,11,Faixa_Etária,W80
+2003,5 a 9 anos,4,Faixa_Etária,W80
+2004,5 a 9 anos,8,Faixa_Etária,W80
+2005,5 a 9 anos,5,Faixa_Etária,W80
+2006,5 a 9 anos,6,Faixa_Etária,W80
+2007,5 a 9 anos,5,Faixa_Etária,W80
+2008,5 a 9 anos,7,Faixa_Etária,W80
+2009,5 a 9 anos,8,Faixa_Etária,W80
+2010,5 a 9 anos,3,Faixa_Etária,W80
+2011,5 a 9 anos,2,Faixa_Etária,W80
+2012,5 a 9 anos,4,Faixa_Etária,W80
+2013,5 a 9 anos,4,Faixa_Etária,W80
+2014,5 a 9 anos,2,Faixa_Etária,W80
+2015,5 a 9 anos,6,Faixa_Etária,W80
+2016,5 a 9 anos,8,Faixa_Etária,W80
+2017,5 a 9 anos,3,Faixa_Etária,W80
+2018,5 a 9 anos,4,Faixa_Etária,W80
+2019,5 a 9 anos,8,Faixa_Etária,W80
+2020,5 a 9 anos,1,Faixa_Etária,W80
+2021,5 a 9 anos,4,Faixa_Etária,W80
+2022,5 a 9 anos,6,Faixa_Etária,W80
+2023,5 a 9 anos,6,Faixa_Etária,W80
+2024,5 a 9 anos,0,Faixa_Etária,W80
+2025,5 a 9 anos,5,Faixa_Etária,W80
+2000,1 Região Norte,3,Região,W79
+2001,1 Região Norte,1,Região,W79
+2002,1 Região Norte,3,Região,W79
+2003,1 Região Norte,5,Região,W79
+2004,1 Região Norte,2,Região,W79
+2005,1 Região Norte,3,Região,W79
+2006,1 Região Norte,3,Região,W79
+2007,1 Região Norte,1,Região,W79
+2008,1 Região Norte,1,Região,W79
+2009,1 Região Norte,2,Região,W79
+2010,1 Região Norte,4,Região,W79
+2011,1 Região Norte,5,Região,W79
+2012,1 Região Norte,3,Região,W79
+2013,1 Região Norte,6,Região,W79
+2014,1 Região Norte,2,Região,W79
+2015,1 Região Norte,4,Região,W79
+2016,1 Região Norte,8,Região,W79
+2017,1 Região Norte,2,Região,W79
+2018,1 Região Norte,4,Região,W79
+2019,1 Região Norte,2,Região,W79
+2020,1 Região Norte,7,Região,W79
+2021,1 Região Norte,9,Região,W79
+2022,1 Região Norte,7,Região,W79
+2023,1 Região Norte,16,Região,W79
+2024,1 Região Norte,23,Região,W79
+2025,1 Região Norte,12,Região,W79
+2000,2 Região Nordeste,9,Região,W79
+2001,2 Região Nordeste,6,Região,W79
+2002,2 Região Nordeste,9,Região,W79
+2003,2 Região Nordeste,6,Região,W79
+2004,2 Região Nordeste,0,Região,W79
+2005,2 Região Nordeste,14,Região,W79
+2006,2 Região Nordeste,16,Região,W79
+2007,2 Região Nordeste,9,Região,W79
+2008,2 Região Nordeste,14,Região,W79
+2009,2 Região Nordeste,11,Região,W79
+2010,2 Região Nordeste,12,Região,W79
+2011,2 Região Nordeste,12,Região,W79
+2012,2 Região Nordeste,14,Região,W79
+2013,2 Região Nordeste,13,Região,W79
+2014,2 Região Nordeste,9,Região,W79
+2015,2 Região Nordeste,6,Região,W79
+2016,2 Região Nordeste,12,Região,W79
+2017,2 Região Nordeste,9,Região,W79
+2018,2 Região Nordeste,11,Região,W79
+2019,2 Região Nordeste,8,Região,W79
+2020,2 Região Nordeste,10,Região,W79
+2021,2 Região Nordeste,13,Região,W79
+2022,2 Região Nordeste,12,Região,W79
+2023,2 Região Nordeste,19,Região,W79
+2024,2 Região Nordeste,23,Região,W79
+2025,2 Região Nordeste,24,Região,W79
+2000,3 Região Sudeste,15,Região,W79
+2001,3 Região Sudeste,11,Região,W79
+2002,3 Região Sudeste,17,Região,W79
+2003,3 Região Sudeste,13,Região,W79
+2004,3 Região Sudeste,10,Região,W79
+2005,3 Região Sudeste,13,Região,W79
+2006,3 Região Sudeste,16,Região,W79
+2007,3 Região Sudeste,11,Região,W79
+2008,3 Região Sudeste,15,Região,W79
+2009,3 Região Sudeste,12,Região,W79
+2010,3 Região Sudeste,9,Região,W79
+2011,3 Região Sudeste,14,Região,W79
+2012,3 Região Sudeste,10,Região,W79
+2013,3 Região Sudeste,13,Região,W79
+2014,3 Região Sudeste,21,Região,W79
+2015,3 Região Sudeste,11,Região,W79
+2016,3 Região Sudeste,11,Região,W79
+2017,3 Região Sudeste,17,Região,W79
+2018,3 Região Sudeste,5,Região,W79
+2019,3 Região Sudeste,16,Região,W79
+2020,3 Região Sudeste,6,Região,W79
+2021,3 Região Sudeste,13,Região,W79
+2022,3 Região Sudeste,15,Região,W79
+2023,3 Região Sudeste,16,Região,W79
+2024,3 Região Sudeste,25,Região,W79
+2025,3 Região Sudeste,22,Região,W79
+2000,4 Região Sul,6,Região,W79
+2001,4 Região Sul,11,Região,W79
+2002,4 Região Sul,6,Região,W79
+2003,4 Região Sul,6,Região,W79
+2004,4 Região Sul,8,Região,W79
+2005,4 Região Sul,7,Região,W79
+2006,4 Região Sul,9,Região,W79
+2007,4 Região Sul,5,Região,W79
+2008,4 Região Sul,6,Região,W79
+2009,4 Região Sul,1,Região,W79
+2010,4 Região Sul,6,Região,W79
+2011,4 Região Sul,4,Região,W79
+2012,4 Região Sul,9,Região,W79
+2013,4 Região Sul,2,Região,W79
+2014,4 Região Sul,8,Região,W79
+2015,4 Região Sul,3,Região,W79
+2016,4 Região Sul,8,Região,W79
+2017,4 Região Sul,5,Região,W79
+2018,4 Região Sul,2,Região,W79
+2019,4 Região Sul,7,Região,W79
+2020,4 Região Sul,5,Região,W79
+2021,4 Região Sul,6,Região,W79
+2022,4 Região Sul,4,Região,W79
+2023,4 Região Sul,20,Região,W79
+2024,4 Região Sul,15,Região,W79
+2025,4 Região Sul,15,Região,W79
+2000,5 Região Centro-Oeste,1,Região,W79
+2001,5 Região Centro-Oeste,5,Região,W79
+2002,5 Região Centro-Oeste,3,Região,W79
+2003,5 Região Centro-Oeste,5,Região,W79
+2004,5 Região Centro-Oeste,6,Região,W79
+2005,5 Região Centro-Oeste,4,Região,W79
+2006,5 Região Centro-Oeste,7,Região,W79
+2007,5 Região Centro-Oeste,6,Região,W79
+2008,5 Região Centro-Oeste,8,Região,W79
+2009,5 Região Centro-Oeste,3,Região,W79
+2010,5 Região Centro-Oeste,3,Região,W79
+2011,5 Região Centro-Oeste,7,Região,W79
+2012,5 Região Centro-Oeste,4,Região,W79
+2013,5 Região Centro-Oeste,7,Região,W79
+2014,5 Região Centro-Oeste,1,Região,W79
+2015,5 Região Centro-Oeste,7,Região,W79
+2016,5 Região Centro-Oeste,6,Região,W79
+2017,5 Região Centro-Oeste,3,Região,W79
+2018,5 Região Centro-Oeste,5,Região,W79
+2019,5 Região Centro-Oeste,4,Região,W79
+2020,5 Região Centro-Oeste,4,Região,W79
+2021,5 Região Centro-Oeste,4,Região,W79
+2022,5 Região Centro-Oeste,8,Região,W79
+2023,5 Região Centro-Oeste,5,Região,W79
+2024,5 Região Centro-Oeste,11,Região,W79
+2025,5 Região Centro-Oeste,8,Região,W79
+2000,1 Região Norte,4,Região,W80
+2001,1 Região Norte,1,Região,W80
+2002,1 Região Norte,3,Região,W80
+2003,1 Região Norte,2,Região,W80
+2004,1 Região Norte,3,Região,W80
+2005,1 Região Norte,2,Região,W80
+2006,1 Região Norte,1,Região,W80
+2007,1 Região Norte,7,Região,W80
+2008,1 Região Norte,2,Região,W80
+2009,1 Região Norte,1,Região,W80
+2010,1 Região Norte,1,Região,W80
+2011,1 Região Norte,3,Região,W80
+2012,1 Região Norte,3,Região,W80
+2013,1 Região Norte,6,Região,W80
+2014,1 Região Norte,0,Região,W80
+2015,1 Região Norte,2,Região,W80
+2016,1 Região Norte,3,Região,W80
+2017,1 Região Norte,2,Região,W80
+2018,1 Região Norte,1,Região,W80
+2019,1 Região Norte,6,Região,W80
+2020,1 Região Norte,3,Região,W80
+2021,1 Região Norte,4,Região,W80
+2022,1 Região Norte,1,Região,W80
+2023,1 Região Norte,4,Região,W80
+2024,1 Região Norte,2,Região,W80
+2025,1 Região Norte,6,Região,W80
+2000,2 Região Nordeste,8,Região,W80
+2001,2 Região Nordeste,6,Região,W80
+2002,2 Região Nordeste,10,Região,W80
+2003,2 Região Nordeste,1,Região,W80
+2004,2 Região Nordeste,6,Região,W80
+2005,2 Região Nordeste,7,Região,W80
+2006,2 Região Nordeste,10,Região,W80
+2007,2 Região Nordeste,5,Região,W80
+2008,2 Região Nordeste,10,Região,W80
+2009,2 Região Nordeste,7,Região,W80
+2010,2 Região Nordeste,8,Região,W80
+2011,2 Região Nordeste,5,Região,W80
+2012,2 Região Nordeste,7,Região,W80
+2013,2 Região Nordeste,4,Região,W80
+2014,2 Região Nordeste,3,Região,W80
+2015,2 Região Nordeste,7,Região,W80
+2016,2 Região Nordeste,2,Região,W80
+2017,2 Região Nordeste,3,Região,W80
+2018,2 Região Nordeste,7,Região,W80
+2019,2 Região Nordeste,5,Região,W80
+2020,2 Região Nordeste,3,Região,W80
+2021,2 Região Nordeste,6,Região,W80
+2022,2 Região Nordeste,4,Região,W80
+2023,2 Região Nordeste,6,Região,W80
+2024,2 Região Nordeste,1,Região,W80
+2025,2 Região Nordeste,5,Região,W80
+2000,3 Região Sudeste,8,Região,W80
+2001,3 Região Sudeste,11,Região,W80
+2002,3 Região Sudeste,9,Região,W80
+2003,3 Região Sudeste,10,Região,W80
+2004,3 Região Sudeste,12,Região,W80
+2005,3 Região Sudeste,11,Região,W80
+2006,3 Região Sudeste,9,Região,W80
+2007,3 Região Sudeste,7,Região,W80
+2008,3 Região Sudeste,7,Região,W80
+2009,3 Região Sudeste,8,Região,W80
+2010,3 Região Sudeste,4,Região,W80
+2011,3 Região Sudeste,5,Região,W80
+2012,3 Região Sudeste,0,Região,W80
+2013,3 Região Sudeste,8,Região,W80
+2014,3 Região Sudeste,7,Região,W80
+2015,3 Região Sudeste,6,Região,W80
+2016,3 Região Sudeste,7,Região,W80
+2017,3 Região Sudeste,3,Região,W80
+2018,3 Região Sudeste,5,Região,W80
+2019,3 Região Sudeste,5,Região,W80
+2020,3 Região Sudeste,4,Região,W80
+2021,3 Região Sudeste,5,Região,W80
+2022,3 Região Sudeste,10,Região,W80
+2023,3 Região Sudeste,6,Região,W80
+2024,3 Região Sudeste,2,Região,W80
+2025,3 Região Sudeste,8,Região,W80
+2000,4 Região Sul,8,Região,W80
+2001,4 Região Sul,3,Região,W80
+2002,4 Região Sul,6,Região,W80
+2003,4 Região Sul,7,Região,W80
+2004,4 Região Sul,5,Região,W80
+2005,4 Região Sul,5,Região,W80
+2006,4 Região Sul,2,Região,W80
+2007,4 Região Sul,5,Região,W80
+2008,4 Região Sul,3,Região,W80
+2009,4 Região Sul,1,Região,W80
+2010,4 Região Sul,0,Região,W80
+2011,4 Região Sul,1,Região,W80
+2012,4 Região Sul,2,Região,W80
+2013,4 Região Sul,7,Região,W80
+2014,4 Região Sul,2,Região,W80
+2015,4 Região Sul,5,Região,W80
+2016,4 Região Sul,3,Região,W80
+2017,4 Região Sul,2,Região,W80
+2018,4 Região Sul,4,Região,W80
+2019,4 Região Sul,2,Região,W80
+2020,4 Região Sul,1,Região,W80
+2021,4 Região Sul,4,Região,W80
+2022,4 Região Sul,3,Região,W80
+2023,4 Região Sul,1,Região,W80
+2024,4 Região Sul,1,Região,W80
+2025,4 Região Sul,2,Região,W80
+2000,5 Região Centro-Oeste,6,Região,W80
+2001,5 Região Centro-Oeste,5,Região,W80
+2002,5 Região Centro-Oeste,10,Região,W80
+2003,5 Região Centro-Oeste,8,Região,W80
+2004,5 Região Centro-Oeste,6,Região,W80
+2005,5 Região Centro-Oeste,3,Região,W80
+2006,5 Região Centro-Oeste,6,Região,W80
+2007,5 Região Centro-Oeste,2,Região,W80
+2008,5 Região Centro-Oeste,2,Região,W80
+2009,5 Região Centro-Oeste,5,Região,W80
+2010,5 Região Centro-Oeste,2,Região,W80
+2011,5 Região Centro-Oeste,0,Região,W80
+2012,5 Região Centro-Oeste,1,Região,W80
+2013,5 Região Centro-Oeste,2,Região,W80
+2014,5 Região Centro-Oeste,2,Região,W80
+2015,5 Região Centro-Oeste,4,Região,W80
+2016,5 Região Centro-Oeste,3,Região,W80
+2017,5 Região Centro-Oeste,4,Região,W80
+2018,5 Região Centro-Oeste,1,Região,W80
+2019,5 Região Centro-Oeste,3,Região,W80
+2020,5 Região Centro-Oeste,2,Região,W80
+2021,5 Região Centro-Oeste,3,Região,W80
+2022,5 Região Centro-Oeste,2,Região,W80
+2023,5 Região Centro-Oeste,1,Região,W80
+2024,5 Região Centro-Oeste,3,Região,W80
+2025,5 Região Centro-Oeste,1,Região,W80
+2000,RO,0,Unidade_da_Federação,W79
+2001,RO,0,Unidade_da_Federação,W79
+2002,RO,0,Unidade_da_Federação,W79
+2003,RO,1,Unidade_da_Federação,W79
+2004,RO,0,Unidade_da_Federação,W79
+2005,RO,0,Unidade_da_Federação,W79
+2006,RO,2,Unidade_da_Federação,W79
+2007,RO,0,Unidade_da_Federação,W79
+2008,RO,1,Unidade_da_Federação,W79
+2009,RO,0,Unidade_da_Federação,W79
+2010,RO,0,Unidade_da_Federação,W79
+2011,RO,0,Unidade_da_Federação,W79
+2012,RO,1,Unidade_da_Federação,W79
+2013,RO,2,Unidade_da_Federação,W79
+2014,RO,0,Unidade_da_Federação,W79
+2015,RO,1,Unidade_da_Federação,W79
+2016,RO,1,Unidade_da_Federação,W79
+2017,RO,0,Unidade_da_Federação,W79
+2018,RO,0,Unidade_da_Federação,W79
+2019,RO,0,Unidade_da_Federação,W79
+2020,RO,2,Unidade_da_Federação,W79
+2021,RO,2,Unidade_da_Federação,W79
+2022,RO,3,Unidade_da_Federação,W79
+2023,RO,1,Unidade_da_Federação,W79
+2024,RO,2,Unidade_da_Federação,W79
+2025,RO,1,Unidade_da_Federação,W79
+2000,AC,2,Unidade_da_Federação,W79
+2001,AC,0,Unidade_da_Federação,W79
+2002,AC,1,Unidade_da_Federação,W79
+2003,AC,1,Unidade_da_Federação,W79
+2004,AC,0,Unidade_da_Federação,W79
+2005,AC,0,Unidade_da_Federação,W79
+2006,AC,0,Unidade_da_Federação,W79
+2007,AC,0,Unidade_da_Federação,W79
+2008,AC,0,Unidade_da_Federação,W79
+2009,AC,0,Unidade_da_Federação,W79
+2010,AC,0,Unidade_da_Federação,W79
+2011,AC,0,Unidade_da_Federação,W79
+2012,AC,0,Unidade_da_Federação,W79
+2013,AC,0,Unidade_da_Federação,W79
+2014,AC,1,Unidade_da_Federação,W79
+2015,AC,0,Unidade_da_Federação,W79
+2016,AC,1,Unidade_da_Federação,W79
+2017,AC,0,Unidade_da_Federação,W79
+2018,AC,1,Unidade_da_Federação,W79
+2019,AC,0,Unidade_da_Federação,W79
+2020,AC,0,Unidade_da_Federação,W79
+2021,AC,0,Unidade_da_Federação,W79
+2022,AC,0,Unidade_da_Federação,W79
+2023,AC,3,Unidade_da_Federação,W79
+2024,AC,0,Unidade_da_Federação,W79
+2025,AC,1,Unidade_da_Federação,W79
+2000,AM,0,Unidade_da_Federação,W79
+2001,AM,0,Unidade_da_Federação,W79
+2002,AM,0,Unidade_da_Federação,W79
+2003,AM,0,Unidade_da_Federação,W79
+2004,AM,1,Unidade_da_Federação,W79
+2005,AM,0,Unidade_da_Federação,W79
+2006,AM,0,Unidade_da_Federação,W79
+2007,AM,0,Unidade_da_Federação,W79
+2008,AM,0,Unidade_da_Federação,W79
+2009,AM,0,Unidade_da_Federação,W79
+2010,AM,2,Unidade_da_Federação,W79
+2011,AM,0,Unidade_da_Federação,W79
+2012,AM,1,Unidade_da_Federação,W79
+2013,AM,1,Unidade_da_Federação,W79
+2014,AM,0,Unidade_da_Federação,W79
+2015,AM,1,Unidade_da_Federação,W79
+2016,AM,2,Unidade_da_Federação,W79
+2017,AM,1,Unidade_da_Federação,W79
+2018,AM,0,Unidade_da_Federação,W79
+2019,AM,0,Unidade_da_Federação,W79
+2020,AM,0,Unidade_da_Federação,W79
+2021,AM,2,Unidade_da_Federação,W79
+2022,AM,1,Unidade_da_Federação,W79
+2023,AM,3,Unidade_da_Federação,W79
+2024,AM,9,Unidade_da_Federação,W79
+2025,AM,3,Unidade_da_Federação,W79
+2000,RR,0,Unidade_da_Federação,W79
+2001,RR,1,Unidade_da_Federação,W79
+2002,RR,0,Unidade_da_Federação,W79
+2003,RR,0,Unidade_da_Federação,W79
+2004,RR,0,Unidade_da_Federação,W79
+2005,RR,0,Unidade_da_Federação,W79
+2006,RR,1,Unidade_da_Federação,W79
+2007,RR,1,Unidade_da_Federação,W79
+2008,RR,0,Unidade_da_Federação,W79
+2009,RR,0,Unidade_da_Federação,W79
+2010,RR,0,Unidade_da_Federação,W79
+2011,RR,0,Unidade_da_Federação,W79
+2012,RR,1,Unidade_da_Federação,W79
+2013,RR,0,Unidade_da_Federação,W79
+2014,RR,0,Unidade_da_Federação,W79
+2015,RR,0,Unidade_da_Federação,W79
+2016,RR,1,Unidade_da_Federação,W79
+2017,RR,0,Unidade_da_Federação,W79
+2018,RR,0,Unidade_da_Federação,W79
+2019,RR,0,Unidade_da_Federação,W79
+2020,RR,0,Unidade_da_Federação,W79
+2021,RR,1,Unidade_da_Federação,W79
+2022,RR,2,Unidade_da_Federação,W79
+2023,RR,0,Unidade_da_Federação,W79
+2024,RR,0,Unidade_da_Federação,W79
+2025,RR,0,Unidade_da_Federação,W79
+2000,PA,1,Unidade_da_Federação,W79
+2001,PA,0,Unidade_da_Federação,W79
+2002,PA,2,Unidade_da_Federação,W79
+2003,PA,2,Unidade_da_Federação,W79
+2004,PA,1,Unidade_da_Federação,W79
+2005,PA,3,Unidade_da_Federação,W79
+2006,PA,0,Unidade_da_Federação,W79
+2007,PA,0,Unidade_da_Federação,W79
+2008,PA,0,Unidade_da_Federação,W79
+2009,PA,2,Unidade_da_Federação,W79
+2010,PA,2,Unidade_da_Federação,W79
+2011,PA,3,Unidade_da_Federação,W79
+2012,PA,0,Unidade_da_Federação,W79
+2013,PA,2,Unidade_da_Federação,W79
+2014,PA,1,Unidade_da_Federação,W79
+2015,PA,2,Unidade_da_Federação,W79
+2016,PA,1,Unidade_da_Federação,W79
+2017,PA,1,Unidade_da_Federação,W79
+2018,PA,1,Unidade_da_Federação,W79
+2019,PA,0,Unidade_da_Federação,W79
+2020,PA,3,Unidade_da_Federação,W79
+2021,PA,1,Unidade_da_Federação,W79
+2022,PA,1,Unidade_da_Federação,W79
+2023,PA,8,Unidade_da_Federação,W79
+2024,PA,10,Unidade_da_Federação,W79
+2025,PA,6,Unidade_da_Federação,W79
+2000,AP,0,Unidade_da_Federação,W79
+2001,AP,0,Unidade_da_Federação,W79
+2002,AP,0,Unidade_da_Federação,W79
+2003,AP,0,Unidade_da_Federação,W79
+2004,AP,0,Unidade_da_Federação,W79
+2005,AP,0,Unidade_da_Federação,W79
+2006,AP,0,Unidade_da_Federação,W79
+2007,AP,0,Unidade_da_Federação,W79
+2008,AP,0,Unidade_da_Federação,W79
+2009,AP,0,Unidade_da_Federação,W79
+2010,AP,0,Unidade_da_Federação,W79
+2011,AP,0,Unidade_da_Federação,W79
+2012,AP,0,Unidade_da_Federação,W79
+2013,AP,0,Unidade_da_Federação,W79
+2014,AP,0,Unidade_da_Federação,W79
+2015,AP,0,Unidade_da_Federação,W79
+2016,AP,0,Unidade_da_Federação,W79
+2017,AP,0,Unidade_da_Federação,W79
+2018,AP,1,Unidade_da_Federação,W79
+2019,AP,0,Unidade_da_Federação,W79
+2020,AP,1,Unidade_da_Federação,W79
+2021,AP,2,Unidade_da_Federação,W79
+2022,AP,0,Unidade_da_Federação,W79
+2023,AP,0,Unidade_da_Federação,W79
+2024,AP,1,Unidade_da_Federação,W79
+2025,AP,1,Unidade_da_Federação,W79
+2000,TO,0,Unidade_da_Federação,W79
+2001,TO,0,Unidade_da_Federação,W79
+2002,TO,0,Unidade_da_Federação,W79
+2003,TO,1,Unidade_da_Federação,W79
+2004,TO,0,Unidade_da_Federação,W79
+2005,TO,0,Unidade_da_Federação,W79
+2006,TO,0,Unidade_da_Federação,W79
+2007,TO,0,Unidade_da_Federação,W79
+2008,TO,0,Unidade_da_Federação,W79
+2009,TO,0,Unidade_da_Federação,W79
+2010,TO,0,Unidade_da_Federação,W79
+2011,TO,2,Unidade_da_Federação,W79
+2012,TO,0,Unidade_da_Federação,W79
+2013,TO,1,Unidade_da_Federação,W79
+2014,TO,0,Unidade_da_Federação,W79
+2015,TO,0,Unidade_da_Federação,W79
+2016,TO,2,Unidade_da_Federação,W79
+2017,TO,0,Unidade_da_Federação,W79
+2018,TO,1,Unidade_da_Federação,W79
+2019,TO,2,Unidade_da_Federação,W79
+2020,TO,1,Unidade_da_Federação,W79
+2021,TO,1,Unidade_da_Federação,W79
+2022,TO,0,Unidade_da_Federação,W79
+2023,TO,1,Unidade_da_Federação,W79
+2024,TO,1,Unidade_da_Federação,W79
+2025,TO,0,Unidade_da_Federação,W79
+2000,MA,0,Unidade_da_Federação,W79
+2001,MA,1,Unidade_da_Federação,W79
+2002,MA,0,Unidade_da_Federação,W79
+2003,MA,0,Unidade_da_Federação,W79
+2004,MA,0,Unidade_da_Federação,W79
+2005,MA,3,Unidade_da_Federação,W79
+2006,MA,5,Unidade_da_Federação,W79
+2007,MA,1,Unidade_da_Federação,W79
+2008,MA,1,Unidade_da_Federação,W79
+2009,MA,1,Unidade_da_Federação,W79
+2010,MA,0,Unidade_da_Federação,W79
+2011,MA,1,Unidade_da_Federação,W79
+2012,MA,1,Unidade_da_Federação,W79
+2013,MA,1,Unidade_da_Federação,W79
+2014,MA,1,Unidade_da_Federação,W79
+2015,MA,0,Unidade_da_Federação,W79
+2016,MA,1,Unidade_da_Federação,W79
+2017,MA,3,Unidade_da_Federação,W79
+2018,MA,1,Unidade_da_Federação,W79
+2019,MA,1,Unidade_da_Federação,W79
+2020,MA,0,Unidade_da_Federação,W79
+2021,MA,0,Unidade_da_Federação,W79
+2022,MA,2,Unidade_da_Federação,W79
+2023,MA,3,Unidade_da_Federação,W79
+2024,MA,11,Unidade_da_Federação,W79
+2025,MA,3,Unidade_da_Federação,W79
+2000,PI,0,Unidade_da_Federação,W79
+2001,PI,0,Unidade_da_Federação,W79
+2002,PI,0,Unidade_da_Federação,W79
+2003,PI,0,Unidade_da_Federação,W79
+2004,PI,0,Unidade_da_Federação,W79
+2005,PI,1,Unidade_da_Federação,W79
+2006,PI,0,Unidade_da_Federação,W79
+2007,PI,0,Unidade_da_Federação,W79
+2008,PI,0,Unidade_da_Federação,W79
+2009,PI,1,Unidade_da_Federação,W79
+2010,PI,1,Unidade_da_Federação,W79
+2011,PI,1,Unidade_da_Federação,W79
+2012,PI,1,Unidade_da_Federação,W79
+2013,PI,1,Unidade_da_Federação,W79
+2014,PI,0,Unidade_da_Federação,W79
+2015,PI,0,Unidade_da_Federação,W79
+2016,PI,3,Unidade_da_Federação,W79
+2017,PI,0,Unidade_da_Federação,W79
+2018,PI,0,Unidade_da_Federação,W79
+2019,PI,0,Unidade_da_Federação,W79
+2020,PI,1,Unidade_da_Federação,W79
+2021,PI,1,Unidade_da_Federação,W79
+2022,PI,1,Unidade_da_Federação,W79
+2023,PI,3,Unidade_da_Federação,W79
+2024,PI,0,Unidade_da_Federação,W79
+2025,PI,4,Unidade_da_Federação,W79
+2000,CE,1,Unidade_da_Federação,W79
+2001,CE,1,Unidade_da_Federação,W79
+2002,CE,3,Unidade_da_Federação,W79
+2003,CE,2,Unidade_da_Federação,W79
+2004,CE,0,Unidade_da_Federação,W79
+2005,CE,0,Unidade_da_Federação,W79
+2006,CE,1,Unidade_da_Federação,W79
+2007,CE,2,Unidade_da_Federação,W79
+2008,CE,0,Unidade_da_Federação,W79
+2009,CE,2,Unidade_da_Federação,W79
+2010,CE,2,Unidade_da_Federação,W79
+2011,CE,0,Unidade_da_Federação,W79
+2012,CE,4,Unidade_da_Federação,W79
+2013,CE,3,Unidade_da_Federação,W79
+2014,CE,1,Unidade_da_Federação,W79
+2015,CE,2,Unidade_da_Federação,W79
+2016,CE,1,Unidade_da_Federação,W79
+2017,CE,3,Unidade_da_Federação,W79
+2018,CE,2,Unidade_da_Federação,W79
+2019,CE,2,Unidade_da_Federação,W79
+2020,CE,1,Unidade_da_Federação,W79
+2021,CE,3,Unidade_da_Federação,W79
+2022,CE,4,Unidade_da_Federação,W79
+2023,CE,0,Unidade_da_Federação,W79
+2024,CE,1,Unidade_da_Federação,W79
+2025,CE,3,Unidade_da_Federação,W79
+2000,RN,0,Unidade_da_Federação,W79
+2001,RN,0,Unidade_da_Federação,W79
+2002,RN,2,Unidade_da_Federação,W79
+2003,RN,0,Unidade_da_Federação,W79
+2004,RN,0,Unidade_da_Federação,W79
+2005,RN,1,Unidade_da_Federação,W79
+2006,RN,1,Unidade_da_Federação,W79
+2007,RN,1,Unidade_da_Federação,W79
+2008,RN,1,Unidade_da_Federação,W79
+2009,RN,0,Unidade_da_Federação,W79
+2010,RN,1,Unidade_da_Federação,W79
+2011,RN,0,Unidade_da_Federação,W79
+2012,RN,0,Unidade_da_Federação,W79
+2013,RN,0,Unidade_da_Federação,W79
+2014,RN,0,Unidade_da_Federação,W79
+2015,RN,0,Unidade_da_Federação,W79
+2016,RN,0,Unidade_da_Federação,W79
+2017,RN,0,Unidade_da_Federação,W79
+2018,RN,1,Unidade_da_Federação,W79
+2019,RN,1,Unidade_da_Federação,W79
+2020,RN,1,Unidade_da_Federação,W79
+2021,RN,1,Unidade_da_Federação,W79
+2022,RN,1,Unidade_da_Federação,W79
+2023,RN,0,Unidade_da_Federação,W79
+2024,RN,1,Unidade_da_Federação,W79
+2025,RN,1,Unidade_da_Federação,W79
+2000,PB,0,Unidade_da_Federação,W79
+2001,PB,0,Unidade_da_Federação,W79
+2002,PB,0,Unidade_da_Federação,W79
+2003,PB,0,Unidade_da_Federação,W79
+2004,PB,0,Unidade_da_Federação,W79
+2005,PB,2,Unidade_da_Federação,W79
+2006,PB,0,Unidade_da_Federação,W79
+2007,PB,0,Unidade_da_Federação,W79
+2008,PB,0,Unidade_da_Federação,W79
+2009,PB,1,Unidade_da_Federação,W79
+2010,PB,2,Unidade_da_Federação,W79
+2011,PB,1,Unidade_da_Federação,W79
+2012,PB,1,Unidade_da_Federação,W79
+2013,PB,0,Unidade_da_Federação,W79
+2014,PB,3,Unidade_da_Federação,W79
+2015,PB,1,Unidade_da_Federação,W79
+2016,PB,1,Unidade_da_Federação,W79
+2017,PB,2,Unidade_da_Federação,W79
+2018,PB,0,Unidade_da_Federação,W79
+2019,PB,0,Unidade_da_Federação,W79
+2020,PB,0,Unidade_da_Federação,W79
+2021,PB,1,Unidade_da_Federação,W79
+2022,PB,0,Unidade_da_Federação,W79
+2023,PB,4,Unidade_da_Federação,W79
+2024,PB,2,Unidade_da_Federação,W79
+2025,PB,2,Unidade_da_Federação,W79
+2000,PE,5,Unidade_da_Federação,W79
+2001,PE,3,Unidade_da_Federação,W79
+2002,PE,1,Unidade_da_Federação,W79
+2003,PE,1,Unidade_da_Federação,W79
+2004,PE,0,Unidade_da_Federação,W79
+2005,PE,5,Unidade_da_Federação,W79
+2006,PE,4,Unidade_da_Federação,W79
+2007,PE,1,Unidade_da_Federação,W79
+2008,PE,4,Unidade_da_Federação,W79
+2009,PE,5,Unidade_da_Federação,W79
+2010,PE,0,Unidade_da_Federação,W79
+2011,PE,5,Unidade_da_Federação,W79
+2012,PE,4,Unidade_da_Federação,W79
+2013,PE,5,Unidade_da_Federação,W79
+2014,PE,2,Unidade_da_Federação,W79
+2015,PE,3,Unidade_da_Federação,W79
+2016,PE,2,Unidade_da_Federação,W79
+2017,PE,0,Unidade_da_Federação,W79
+2018,PE,5,Unidade_da_Federação,W79
+2019,PE,2,Unidade_da_Federação,W79
+2020,PE,2,Unidade_da_Federação,W79
+2021,PE,3,Unidade_da_Federação,W79
+2022,PE,1,Unidade_da_Federação,W79
+2023,PE,4,Unidade_da_Federação,W79
+2024,PE,3,Unidade_da_Federação,W79
+2025,PE,5,Unidade_da_Federação,W79
+2000,AL,1,Unidade_da_Federação,W79
+2001,AL,0,Unidade_da_Federação,W79
+2002,AL,1,Unidade_da_Federação,W79
+2003,AL,1,Unidade_da_Federação,W79
+2004,AL,0,Unidade_da_Federação,W79
+2005,AL,0,Unidade_da_Federação,W79
+2006,AL,1,Unidade_da_Federação,W79
+2007,AL,1,Unidade_da_Federação,W79
+2008,AL,2,Unidade_da_Federação,W79
+2009,AL,0,Unidade_da_Federação,W79
+2010,AL,3,Unidade_da_Federação,W79
+2011,AL,1,Unidade_da_Federação,W79
+2012,AL,0,Unidade_da_Federação,W79
+2013,AL,0,Unidade_da_Federação,W79
+2014,AL,2,Unidade_da_Federação,W79
+2015,AL,0,Unidade_da_Federação,W79
+2016,AL,1,Unidade_da_Federação,W79
+2017,AL,0,Unidade_da_Federação,W79
+2018,AL,0,Unidade_da_Federação,W79
+2019,AL,0,Unidade_da_Federação,W79
+2020,AL,1,Unidade_da_Federação,W79
+2021,AL,0,Unidade_da_Federação,W79
+2022,AL,1,Unidade_da_Federação,W79
+2023,AL,2,Unidade_da_Federação,W79
+2024,AL,1,Unidade_da_Federação,W79
+2025,AL,1,Unidade_da_Federação,W79
+2000,SE,0,Unidade_da_Federação,W79
+2001,SE,0,Unidade_da_Federação,W79
+2002,SE,1,Unidade_da_Federação,W79
+2003,SE,0,Unidade_da_Federação,W79
+2004,SE,0,Unidade_da_Federação,W79
+2005,SE,0,Unidade_da_Federação,W79
+2006,SE,1,Unidade_da_Federação,W79
+2007,SE,0,Unidade_da_Federação,W79
+2008,SE,1,Unidade_da_Federação,W79
+2009,SE,0,Unidade_da_Federação,W79
+2010,SE,0,Unidade_da_Federação,W79
+2011,SE,1,Unidade_da_Federação,W79
+2012,SE,0,Unidade_da_Federação,W79
+2013,SE,0,Unidade_da_Federação,W79
+2014,SE,0,Unidade_da_Federação,W79
+2015,SE,0,Unidade_da_Federação,W79
+2016,SE,0,Unidade_da_Federação,W79
+2017,SE,0,Unidade_da_Federação,W79
+2018,SE,1,Unidade_da_Federação,W79
+2019,SE,0,Unidade_da_Federação,W79
+2020,SE,0,Unidade_da_Federação,W79
+2021,SE,0,Unidade_da_Federação,W79
+2022,SE,0,Unidade_da_Federação,W79
+2023,SE,0,Unidade_da_Federação,W79
+2024,SE,1,Unidade_da_Federação,W79
+2025,SE,0,Unidade_da_Federação,W79
+2000,BA,2,Unidade_da_Federação,W79
+2001,BA,1,Unidade_da_Federação,W79
+2002,BA,1,Unidade_da_Federação,W79
+2003,BA,2,Unidade_da_Federação,W79
+2004,BA,0,Unidade_da_Federação,W79
+2005,BA,2,Unidade_da_Federação,W79
+2006,BA,3,Unidade_da_Federação,W79
+2007,BA,3,Unidade_da_Federação,W79
+2008,BA,5,Unidade_da_Federação,W79
+2009,BA,1,Unidade_da_Federação,W79
+2010,BA,3,Unidade_da_Federação,W79
+2011,BA,2,Unidade_da_Federação,W79
+2012,BA,3,Unidade_da_Federação,W79
+2013,BA,3,Unidade_da_Federação,W79
+2014,BA,0,Unidade_da_Federação,W79
+2015,BA,0,Unidade_da_Federação,W79
+2016,BA,3,Unidade_da_Federação,W79
+2017,BA,1,Unidade_da_Federação,W79
+2018,BA,1,Unidade_da_Federação,W79
+2019,BA,2,Unidade_da_Federação,W79
+2020,BA,4,Unidade_da_Federação,W79
+2021,BA,4,Unidade_da_Federação,W79
+2022,BA,2,Unidade_da_Federação,W79
+2023,BA,3,Unidade_da_Federação,W79
+2024,BA,3,Unidade_da_Federação,W79
+2025,BA,5,Unidade_da_Federação,W79
+2000,MG,2,Unidade_da_Federação,W79
+2001,MG,1,Unidade_da_Federação,W79
+2002,MG,4,Unidade_da_Federação,W79
+2003,MG,1,Unidade_da_Federação,W79
+2004,MG,2,Unidade_da_Federação,W79
+2005,MG,2,Unidade_da_Federação,W79
+2006,MG,1,Unidade_da_Federação,W79
+2007,MG,3,Unidade_da_Federação,W79
+2008,MG,3,Unidade_da_Federação,W79
+2009,MG,4,Unidade_da_Federação,W79
+2010,MG,3,Unidade_da_Federação,W79
+2011,MG,2,Unidade_da_Federação,W79
+2012,MG,3,Unidade_da_Federação,W79
+2013,MG,2,Unidade_da_Federação,W79
+2014,MG,5,Unidade_da_Federação,W79
+2015,MG,3,Unidade_da_Federação,W79
+2016,MG,3,Unidade_da_Federação,W79
+2017,MG,2,Unidade_da_Federação,W79
+2018,MG,2,Unidade_da_Federação,W79
+2019,MG,4,Unidade_da_Federação,W79
+2020,MG,0,Unidade_da_Federação,W79
+2021,MG,2,Unidade_da_Federação,W79
+2022,MG,3,Unidade_da_Federação,W79
+2023,MG,6,Unidade_da_Federação,W79
+2024,MG,5,Unidade_da_Federação,W79
+2025,MG,5,Unidade_da_Federação,W79
+2000,ES,0,Unidade_da_Federação,W79
+2001,ES,0,Unidade_da_Federação,W79
+2002,ES,1,Unidade_da_Federação,W79
+2003,ES,1,Unidade_da_Federação,W79
+2004,ES,1,Unidade_da_Federação,W79
+2005,ES,1,Unidade_da_Federação,W79
+2006,ES,1,Unidade_da_Federação,W79
+2007,ES,0,Unidade_da_Federação,W79
+2008,ES,1,Unidade_da_Federação,W79
+2009,ES,0,Unidade_da_Federação,W79
+2010,ES,1,Unidade_da_Federação,W79
+2011,ES,0,Unidade_da_Federação,W79
+2012,ES,0,Unidade_da_Federação,W79
+2013,ES,0,Unidade_da_Federação,W79
+2014,ES,3,Unidade_da_Federação,W79
+2015,ES,0,Unidade_da_Federação,W79
+2016,ES,0,Unidade_da_Federação,W79
+2017,ES,1,Unidade_da_Federação,W79
+2018,ES,0,Unidade_da_Federação,W79
+2019,ES,0,Unidade_da_Federação,W79
+2020,ES,0,Unidade_da_Federação,W79
+2021,ES,1,Unidade_da_Federação,W79
+2022,ES,0,Unidade_da_Federação,W79
+2023,ES,0,Unidade_da_Federação,W79
+2024,ES,0,Unidade_da_Federação,W79
+2025,ES,0,Unidade_da_Federação,W79
+2000,RJ,1,Unidade_da_Federação,W79
+2001,RJ,3,Unidade_da_Federação,W79
+2002,RJ,3,Unidade_da_Federação,W79
+2003,RJ,0,Unidade_da_Federação,W79
+2004,RJ,2,Unidade_da_Federação,W79
+2005,RJ,2,Unidade_da_Federação,W79
+2006,RJ,3,Unidade_da_Federação,W79
+2007,RJ,2,Unidade_da_Federação,W79
+2008,RJ,2,Unidade_da_Federação,W79
+2009,RJ,2,Unidade_da_Federação,W79
+2010,RJ,2,Unidade_da_Federação,W79
+2011,RJ,2,Unidade_da_Federação,W79
+2012,RJ,1,Unidade_da_Federação,W79
+2013,RJ,0,Unidade_da_Federação,W79
+2014,RJ,1,Unidade_da_Federação,W79
+2015,RJ,0,Unidade_da_Federação,W79
+2016,RJ,3,Unidade_da_Federação,W79
+2017,RJ,3,Unidade_da_Federação,W79
+2018,RJ,0,Unidade_da_Federação,W79
+2019,RJ,5,Unidade_da_Federação,W79
+2020,RJ,2,Unidade_da_Federação,W79
+2021,RJ,4,Unidade_da_Federação,W79
+2022,RJ,1,Unidade_da_Federação,W79
+2023,RJ,5,Unidade_da_Federação,W79
+2024,RJ,5,Unidade_da_Federação,W79
+2025,RJ,4,Unidade_da_Federação,W79
+2000,SP,12,Unidade_da_Federação,W79
+2001,SP,7,Unidade_da_Federação,W79
+2002,SP,9,Unidade_da_Federação,W79
+2003,SP,11,Unidade_da_Federação,W79
+2004,SP,5,Unidade_da_Federação,W79
+2005,SP,8,Unidade_da_Federação,W79
+2006,SP,11,Unidade_da_Federação,W79
+2007,SP,6,Unidade_da_Federação,W79
+2008,SP,9,Unidade_da_Federação,W79
+2009,SP,6,Unidade_da_Federação,W79
+2010,SP,3,Unidade_da_Federação,W79
+2011,SP,10,Unidade_da_Federação,W79
+2012,SP,6,Unidade_da_Federação,W79
+2013,SP,11,Unidade_da_Federação,W79
+2014,SP,12,Unidade_da_Federação,W79
+2015,SP,8,Unidade_da_Federação,W79
+2016,SP,5,Unidade_da_Federação,W79
+2017,SP,11,Unidade_da_Federação,W79
+2018,SP,3,Unidade_da_Federação,W79
+2019,SP,7,Unidade_da_Federação,W79
+2020,SP,4,Unidade_da_Federação,W79
+2021,SP,6,Unidade_da_Federação,W79
+2022,SP,11,Unidade_da_Federação,W79
+2023,SP,5,Unidade_da_Federação,W79
+2024,SP,15,Unidade_da_Federação,W79
+2025,SP,13,Unidade_da_Federação,W79
+2000,PR,2,Unidade_da_Federação,W79
+2001,PR,5,Unidade_da_Federação,W79
+2002,PR,5,Unidade_da_Federação,W79
+2003,PR,3,Unidade_da_Federação,W79
+2004,PR,6,Unidade_da_Federação,W79
+2005,PR,5,Unidade_da_Federação,W79
+2006,PR,5,Unidade_da_Federação,W79
+2007,PR,2,Unidade_da_Federação,W79
+2008,PR,4,Unidade_da_Federação,W79
+2009,PR,0,Unidade_da_Federação,W79
+2010,PR,4,Unidade_da_Federação,W79
+2011,PR,2,Unidade_da_Federação,W79
+2012,PR,2,Unidade_da_Federação,W79
+2013,PR,0,Unidade_da_Federação,W79
+2014,PR,2,Unidade_da_Federação,W79
+2015,PR,2,Unidade_da_Federação,W79
+2016,PR,2,Unidade_da_Federação,W79
+2017,PR,3,Unidade_da_Federação,W79
+2018,PR,0,Unidade_da_Federação,W79
+2019,PR,3,Unidade_da_Federação,W79
+2020,PR,3,Unidade_da_Federação,W79
+2021,PR,1,Unidade_da_Federação,W79
+2022,PR,1,Unidade_da_Federação,W79
+2023,PR,7,Unidade_da_Federação,W79
+2024,PR,8,Unidade_da_Federação,W79
+2025,PR,6,Unidade_da_Federação,W79
+2000,SC,1,Unidade_da_Federação,W79
+2001,SC,1,Unidade_da_Federação,W79
+2002,SC,1,Unidade_da_Federação,W79
+2003,SC,0,Unidade_da_Federação,W79
+2004,SC,0,Unidade_da_Federação,W79
+2005,SC,0,Unidade_da_Federação,W79
+2006,SC,0,Unidade_da_Federação,W79
+2007,SC,0,Unidade_da_Federação,W79
+2008,SC,1,Unidade_da_Federação,W79
+2009,SC,1,Unidade_da_Federação,W79
+2010,SC,1,Unidade_da_Federação,W79
+2011,SC,1,Unidade_da_Federação,W79
+2012,SC,1,Unidade_da_Federação,W79
+2013,SC,2,Unidade_da_Federação,W79
+2014,SC,2,Unidade_da_Federação,W79
+2015,SC,0,Unidade_da_Federação,W79
+2016,SC,1,Unidade_da_Federação,W79
+2017,SC,0,Unidade_da_Federação,W79
+2018,SC,0,Unidade_da_Federação,W79
+2019,SC,1,Unidade_da_Federação,W79
+2020,SC,1,Unidade_da_Federação,W79
+2021,SC,2,Unidade_da_Federação,W79
+2022,SC,0,Unidade_da_Federação,W79
+2023,SC,8,Unidade_da_Federação,W79
+2024,SC,1,Unidade_da_Federação,W79
+2025,SC,5,Unidade_da_Federação,W79
+2000,RS,3,Unidade_da_Federação,W79
+2001,RS,5,Unidade_da_Federação,W79
+2002,RS,0,Unidade_da_Federação,W79
+2003,RS,3,Unidade_da_Federação,W79
+2004,RS,2,Unidade_da_Federação,W79
+2005,RS,2,Unidade_da_Federação,W79
+2006,RS,4,Unidade_da_Federação,W79
+2007,RS,3,Unidade_da_Federação,W79
+2008,RS,1,Unidade_da_Federação,W79
+2009,RS,0,Unidade_da_Federação,W79
+2010,RS,1,Unidade_da_Federação,W79
+2011,RS,1,Unidade_da_Federação,W79
+2012,RS,6,Unidade_da_Federação,W79
+2013,RS,0,Unidade_da_Federação,W79
+2014,RS,4,Unidade_da_Federação,W79
+2015,RS,1,Unidade_da_Federação,W79
+2016,RS,5,Unidade_da_Federação,W79
+2017,RS,2,Unidade_da_Federação,W79
+2018,RS,2,Unidade_da_Federação,W79
+2019,RS,3,Unidade_da_Federação,W79
+2020,RS,1,Unidade_da_Federação,W79
+2021,RS,3,Unidade_da_Federação,W79
+2022,RS,3,Unidade_da_Federação,W79
+2023,RS,5,Unidade_da_Federação,W79
+2024,RS,6,Unidade_da_Federação,W79
+2025,RS,4,Unidade_da_Federação,W79
+2000,MS,0,Unidade_da_Federação,W79
+2001,MS,1,Unidade_da_Federação,W79
+2002,MS,2,Unidade_da_Federação,W79
+2003,MS,2,Unidade_da_Federação,W79
+2004,MS,1,Unidade_da_Federação,W79
+2005,MS,1,Unidade_da_Federação,W79
+2006,MS,2,Unidade_da_Federação,W79
+2007,MS,1,Unidade_da_Federação,W79
+2008,MS,2,Unidade_da_Federação,W79
+2009,MS,0,Unidade_da_Federação,W79
+2010,MS,1,Unidade_da_Federação,W79
+2011,MS,1,Unidade_da_Federação,W79
+2012,MS,3,Unidade_da_Federação,W79
+2013,MS,1,Unidade_da_Federação,W79
+2014,MS,0,Unidade_da_Federação,W79
+2015,MS,2,Unidade_da_Federação,W79
+2016,MS,1,Unidade_da_Federação,W79
+2017,MS,2,Unidade_da_Federação,W79
+2018,MS,0,Unidade_da_Federação,W79
+2019,MS,0,Unidade_da_Federação,W79
+2020,MS,0,Unidade_da_Federação,W79
+2021,MS,1,Unidade_da_Federação,W79
+2022,MS,2,Unidade_da_Federação,W79
+2023,MS,1,Unidade_da_Federação,W79
+2024,MS,6,Unidade_da_Federação,W79
+2025,MS,1,Unidade_da_Federação,W79
+2000,MT,0,Unidade_da_Federação,W79
+2001,MT,1,Unidade_da_Federação,W79
+2002,MT,0,Unidade_da_Federação,W79
+2003,MT,1,Unidade_da_Federação,W79
+2004,MT,1,Unidade_da_Federação,W79
+2005,MT,0,Unidade_da_Federação,W79
+2006,MT,3,Unidade_da_Federação,W79
+2007,MT,3,Unidade_da_Federação,W79
+2008,MT,2,Unidade_da_Federação,W79
+2009,MT,0,Unidade_da_Federação,W79
+2010,MT,0,Unidade_da_Federação,W79
+2011,MT,3,Unidade_da_Federação,W79
+2012,MT,1,Unidade_da_Federação,W79
+2013,MT,1,Unidade_da_Federação,W79
+2014,MT,0,Unidade_da_Federação,W79
+2015,MT,1,Unidade_da_Federação,W79
+2016,MT,1,Unidade_da_Federação,W79
+2017,MT,1,Unidade_da_Federação,W79
+2018,MT,0,Unidade_da_Federação,W79
+2019,MT,1,Unidade_da_Federação,W79
+2020,MT,1,Unidade_da_Federação,W79
+2021,MT,0,Unidade_da_Federação,W79
+2022,MT,2,Unidade_da_Federação,W79
+2023,MT,0,Unidade_da_Federação,W79
+2024,MT,3,Unidade_da_Federação,W79
+2025,MT,5,Unidade_da_Federação,W79
+2000,GO,1,Unidade_da_Federação,W79
+2001,GO,3,Unidade_da_Federação,W79
+2002,GO,0,Unidade_da_Federação,W79
+2003,GO,2,Unidade_da_Federação,W79
+2004,GO,2,Unidade_da_Federação,W79
+2005,GO,0,Unidade_da_Federação,W79
+2006,GO,1,Unidade_da_Federação,W79
+2007,GO,1,Unidade_da_Federação,W79
+2008,GO,2,Unidade_da_Federação,W79
+2009,GO,2,Unidade_da_Federação,W79
+2010,GO,1,Unidade_da_Federação,W79
+2011,GO,2,Unidade_da_Federação,W79
+2012,GO,0,Unidade_da_Federação,W79
+2013,GO,3,Unidade_da_Federação,W79
+2014,GO,0,Unidade_da_Federação,W79
+2015,GO,4,Unidade_da_Federação,W79
+2016,GO,4,Unidade_da_Federação,W79
+2017,GO,0,Unidade_da_Federação,W79
+2018,GO,4,Unidade_da_Federação,W79
+2019,GO,0,Unidade_da_Federação,W79
+2020,GO,1,Unidade_da_Federação,W79
+2021,GO,2,Unidade_da_Federação,W79
+2022,GO,3,Unidade_da_Federação,W79
+2023,GO,4,Unidade_da_Federação,W79
+2024,GO,1,Unidade_da_Federação,W79
+2025,GO,1,Unidade_da_Federação,W79
+2000,DF,0,Unidade_da_Federação,W79
+2001,DF,0,Unidade_da_Federação,W79
+2002,DF,1,Unidade_da_Federação,W79
+2003,DF,0,Unidade_da_Federação,W79
+2004,DF,2,Unidade_da_Federação,W79
+2005,DF,3,Unidade_da_Federação,W79
+2006,DF,1,Unidade_da_Federação,W79
+2007,DF,1,Unidade_da_Federação,W79
+2008,DF,2,Unidade_da_Federação,W79
+2009,DF,1,Unidade_da_Federação,W79
+2010,DF,1,Unidade_da_Federação,W79
+2011,DF,1,Unidade_da_Federação,W79
+2012,DF,0,Unidade_da_Federação,W79
+2013,DF,2,Unidade_da_Federação,W79
+2014,DF,1,Unidade_da_Federação,W79
+2015,DF,0,Unidade_da_Federação,W79
+2016,DF,0,Unidade_da_Federação,W79
+2017,DF,0,Unidade_da_Federação,W79
+2018,DF,1,Unidade_da_Federação,W79
+2019,DF,3,Unidade_da_Federação,W79
+2020,DF,2,Unidade_da_Federação,W79
+2021,DF,1,Unidade_da_Federação,W79
+2022,DF,1,Unidade_da_Federação,W79
+2023,DF,0,Unidade_da_Federação,W79
+2024,DF,1,Unidade_da_Federação,W79
+2025,DF,1,Unidade_da_Federação,W79
+2000,RO,0,Unidade_da_Federação,W80
+2001,RO,0,Unidade_da_Federação,W80
+2002,RO,0,Unidade_da_Federação,W80
+2003,RO,0,Unidade_da_Federação,W80
+2004,RO,0,Unidade_da_Federação,W80
+2005,RO,0,Unidade_da_Federação,W80
+2006,RO,0,Unidade_da_Federação,W80
+2007,RO,1,Unidade_da_Federação,W80
+2008,RO,0,Unidade_da_Federação,W80
+2009,RO,0,Unidade_da_Federação,W80
+2010,RO,0,Unidade_da_Federação,W80
+2011,RO,1,Unidade_da_Federação,W80
+2012,RO,0,Unidade_da_Federação,W80
+2013,RO,1,Unidade_da_Federação,W80
+2014,RO,0,Unidade_da_Federação,W80
+2015,RO,0,Unidade_da_Federação,W80
+2016,RO,0,Unidade_da_Federação,W80
+2017,RO,1,Unidade_da_Federação,W80
+2018,RO,0,Unidade_da_Federação,W80
+2019,RO,0,Unidade_da_Federação,W80
+2020,RO,0,Unidade_da_Federação,W80
+2021,RO,0,Unidade_da_Federação,W80
+2022,RO,0,Unidade_da_Federação,W80
+2023,RO,0,Unidade_da_Federação,W80
+2024,RO,1,Unidade_da_Federação,W80
+2025,RO,1,Unidade_da_Federação,W80
+2000,AC,0,Unidade_da_Federação,W80
+2001,AC,0,Unidade_da_Federação,W80
+2002,AC,0,Unidade_da_Federação,W80
+2003,AC,0,Unidade_da_Federação,W80
+2004,AC,0,Unidade_da_Federação,W80
+2005,AC,0,Unidade_da_Federação,W80
+2006,AC,0,Unidade_da_Federação,W80
+2007,AC,1,Unidade_da_Federação,W80
+2008,AC,0,Unidade_da_Federação,W80
+2009,AC,0,Unidade_da_Federação,W80
+2010,AC,0,Unidade_da_Federação,W80
+2011,AC,0,Unidade_da_Federação,W80
+2012,AC,0,Unidade_da_Federação,W80
+2013,AC,0,Unidade_da_Federação,W80
+2014,AC,0,Unidade_da_Federação,W80
+2015,AC,0,Unidade_da_Federação,W80
+2016,AC,0,Unidade_da_Federação,W80
+2017,AC,0,Unidade_da_Federação,W80
+2018,AC,0,Unidade_da_Federação,W80
+2019,AC,0,Unidade_da_Federação,W80
+2020,AC,0,Unidade_da_Federação,W80
+2021,AC,1,Unidade_da_Federação,W80
+2022,AC,0,Unidade_da_Federação,W80
+2023,AC,0,Unidade_da_Federação,W80
+2024,AC,0,Unidade_da_Federação,W80
+2025,AC,3,Unidade_da_Federação,W80
+2000,AM,2,Unidade_da_Federação,W80
+2001,AM,0,Unidade_da_Federação,W80
+2002,AM,1,Unidade_da_Federação,W80
+2003,AM,0,Unidade_da_Federação,W80
+2004,AM,0,Unidade_da_Federação,W80
+2005,AM,1,Unidade_da_Federação,W80
+2006,AM,0,Unidade_da_Federação,W80
+2007,AM,1,Unidade_da_Federação,W80
+2008,AM,1,Unidade_da_Federação,W80
+2009,AM,0,Unidade_da_Federação,W80
+2010,AM,0,Unidade_da_Federação,W80
+2011,AM,1,Unidade_da_Federação,W80
+2012,AM,1,Unidade_da_Federação,W80
+2013,AM,2,Unidade_da_Federação,W80
+2014,AM,0,Unidade_da_Federação,W80
+2015,AM,0,Unidade_da_Federação,W80
+2016,AM,2,Unidade_da_Federação,W80
+2017,AM,1,Unidade_da_Federação,W80
+2018,AM,0,Unidade_da_Federação,W80
+2019,AM,2,Unidade_da_Federação,W80
+2020,AM,1,Unidade_da_Federação,W80
+2021,AM,1,Unidade_da_Federação,W80
+2022,AM,0,Unidade_da_Federação,W80
+2023,AM,3,Unidade_da_Federação,W80
+2024,AM,0,Unidade_da_Federação,W80
+2025,AM,0,Unidade_da_Federação,W80
+2000,RR,0,Unidade_da_Federação,W80
+2001,RR,0,Unidade_da_Federação,W80
+2002,RR,0,Unidade_da_Federação,W80
+2003,RR,0,Unidade_da_Federação,W80
+2004,RR,0,Unidade_da_Federação,W80
+2005,RR,0,Unidade_da_Federação,W80
+2006,RR,1,Unidade_da_Federação,W80
+2007,RR,0,Unidade_da_Federação,W80
+2008,RR,0,Unidade_da_Federação,W80
+2009,RR,0,Unidade_da_Federação,W80
+2010,RR,0,Unidade_da_Federação,W80
+2011,RR,0,Unidade_da_Federação,W80
+2012,RR,1,Unidade_da_Federação,W80
+2013,RR,2,Unidade_da_Federação,W80
+2014,RR,0,Unidade_da_Federação,W80
+2015,RR,0,Unidade_da_Federação,W80
+2016,RR,0,Unidade_da_Federação,W80
+2017,RR,0,Unidade_da_Federação,W80
+2018,RR,0,Unidade_da_Federação,W80
+2019,RR,1,Unidade_da_Federação,W80
+2020,RR,1,Unidade_da_Federação,W80
+2021,RR,1,Unidade_da_Federação,W80
+2022,RR,0,Unidade_da_Federação,W80
+2023,RR,0,Unidade_da_Federação,W80
+2024,RR,0,Unidade_da_Federação,W80
+2025,RR,0,Unidade_da_Federação,W80
+2000,PA,1,Unidade_da_Federação,W80
+2001,PA,0,Unidade_da_Federação,W80
+2002,PA,1,Unidade_da_Federação,W80
+2003,PA,2,Unidade_da_Federação,W80
+2004,PA,2,Unidade_da_Federação,W80
+2005,PA,0,Unidade_da_Federação,W80
+2006,PA,0,Unidade_da_Federação,W80
+2007,PA,3,Unidade_da_Federação,W80
+2008,PA,1,Unidade_da_Federação,W80
+2009,PA,1,Unidade_da_Federação,W80
+2010,PA,1,Unidade_da_Federação,W80
+2011,PA,1,Unidade_da_Federação,W80
+2012,PA,1,Unidade_da_Federação,W80
+2013,PA,0,Unidade_da_Federação,W80
+2014,PA,0,Unidade_da_Federação,W80
+2015,PA,0,Unidade_da_Federação,W80
+2016,PA,1,Unidade_da_Federação,W80
+2017,PA,0,Unidade_da_Federação,W80
+2018,PA,1,Unidade_da_Federação,W80
+2019,PA,3,Unidade_da_Federação,W80
+2020,PA,1,Unidade_da_Federação,W80
+2021,PA,1,Unidade_da_Federação,W80
+2022,PA,1,Unidade_da_Federação,W80
+2023,PA,1,Unidade_da_Federação,W80
+2024,PA,1,Unidade_da_Federação,W80
+2025,PA,1,Unidade_da_Federação,W80
+2000,AP,0,Unidade_da_Federação,W80
+2001,AP,0,Unidade_da_Federação,W80
+2002,AP,1,Unidade_da_Federação,W80
+2003,AP,0,Unidade_da_Federação,W80
+2004,AP,0,Unidade_da_Federação,W80
+2005,AP,0,Unidade_da_Federação,W80
+2006,AP,0,Unidade_da_Federação,W80
+2007,AP,1,Unidade_da_Federação,W80
+2008,AP,0,Unidade_da_Federação,W80
+2009,AP,0,Unidade_da_Federação,W80
+2010,AP,0,Unidade_da_Federação,W80
+2011,AP,0,Unidade_da_Federação,W80
+2012,AP,0,Unidade_da_Federação,W80
+2013,AP,0,Unidade_da_Federação,W80
+2014,AP,0,Unidade_da_Federação,W80
+2015,AP,0,Unidade_da_Federação,W80
+2016,AP,0,Unidade_da_Federação,W80
+2017,AP,0,Unidade_da_Federação,W80
+2018,AP,0,Unidade_da_Federação,W80
+2019,AP,0,Unidade_da_Federação,W80
+2020,AP,0,Unidade_da_Federação,W80
+2021,AP,0,Unidade_da_Federação,W80
+2022,AP,0,Unidade_da_Federação,W80
+2023,AP,0,Unidade_da_Federação,W80
+2024,AP,0,Unidade_da_Federação,W80
+2025,AP,0,Unidade_da_Federação,W80
+2000,TO,1,Unidade_da_Federação,W80
+2001,TO,1,Unidade_da_Federação,W80
+2002,TO,0,Unidade_da_Federação,W80
+2003,TO,0,Unidade_da_Federação,W80
+2004,TO,1,Unidade_da_Federação,W80
+2005,TO,1,Unidade_da_Federação,W80
+2006,TO,0,Unidade_da_Federação,W80
+2007,TO,0,Unidade_da_Federação,W80
+2008,TO,0,Unidade_da_Federação,W80
+2009,TO,0,Unidade_da_Federação,W80
+2010,TO,0,Unidade_da_Federação,W80
+2011,TO,0,Unidade_da_Federação,W80
+2012,TO,0,Unidade_da_Federação,W80
+2013,TO,1,Unidade_da_Federação,W80
+2014,TO,0,Unidade_da_Federação,W80
+2015,TO,2,Unidade_da_Federação,W80
+2016,TO,0,Unidade_da_Federação,W80
+2017,TO,0,Unidade_da_Federação,W80
+2018,TO,0,Unidade_da_Federação,W80
+2019,TO,0,Unidade_da_Federação,W80
+2020,TO,0,Unidade_da_Federação,W80
+2021,TO,0,Unidade_da_Federação,W80
+2022,TO,0,Unidade_da_Federação,W80
+2023,TO,0,Unidade_da_Federação,W80
+2024,TO,0,Unidade_da_Federação,W80
+2025,TO,1,Unidade_da_Federação,W80
+2000,MA,4,Unidade_da_Federação,W80
+2001,MA,0,Unidade_da_Federação,W80
+2002,MA,1,Unidade_da_Federação,W80
+2003,MA,0,Unidade_da_Federação,W80
+2004,MA,0,Unidade_da_Federação,W80
+2005,MA,1,Unidade_da_Federação,W80
+2006,MA,0,Unidade_da_Federação,W80
+2007,MA,2,Unidade_da_Federação,W80
+2008,MA,1,Unidade_da_Federação,W80
+2009,MA,1,Unidade_da_Federação,W80
+2010,MA,0,Unidade_da_Federação,W80
+2011,MA,1,Unidade_da_Federação,W80
+2012,MA,2,Unidade_da_Federação,W80
+2013,MA,1,Unidade_da_Federação,W80
+2014,MA,1,Unidade_da_Federação,W80
+2015,MA,1,Unidade_da_Federação,W80
+2016,MA,0,Unidade_da_Federação,W80
+2017,MA,1,Unidade_da_Federação,W80
+2018,MA,5,Unidade_da_Federação,W80
+2019,MA,2,Unidade_da_Federação,W80
+2020,MA,0,Unidade_da_Federação,W80
+2021,MA,1,Unidade_da_Federação,W80
+2022,MA,1,Unidade_da_Federação,W80
+2023,MA,1,Unidade_da_Federação,W80
+2024,MA,0,Unidade_da_Federação,W80
+2025,MA,0,Unidade_da_Federação,W80
+2000,PI,0,Unidade_da_Federação,W80
+2001,PI,0,Unidade_da_Federação,W80
+2002,PI,0,Unidade_da_Federação,W80
+2003,PI,0,Unidade_da_Federação,W80
+2004,PI,0,Unidade_da_Federação,W80
+2005,PI,0,Unidade_da_Federação,W80
+2006,PI,1,Unidade_da_Federação,W80
+2007,PI,0,Unidade_da_Federação,W80
+2008,PI,0,Unidade_da_Federação,W80
+2009,PI,0,Unidade_da_Federação,W80
+2010,PI,0,Unidade_da_Federação,W80
+2011,PI,1,Unidade_da_Federação,W80
+2012,PI,0,Unidade_da_Federação,W80
+2013,PI,0,Unidade_da_Federação,W80
+2014,PI,0,Unidade_da_Federação,W80
+2015,PI,0,Unidade_da_Federação,W80
+2016,PI,0,Unidade_da_Federação,W80
+2017,PI,0,Unidade_da_Federação,W80
+2018,PI,0,Unidade_da_Federação,W80
+2019,PI,0,Unidade_da_Federação,W80
+2020,PI,0,Unidade_da_Federação,W80
+2021,PI,0,Unidade_da_Federação,W80
+2022,PI,1,Unidade_da_Federação,W80
+2023,PI,0,Unidade_da_Federação,W80
+2024,PI,0,Unidade_da_Federação,W80
+2025,PI,0,Unidade_da_Federação,W80
+2000,CE,1,Unidade_da_Federação,W80
+2001,CE,3,Unidade_da_Federação,W80
+2002,CE,3,Unidade_da_Federação,W80
+2003,CE,0,Unidade_da_Federação,W80
+2004,CE,1,Unidade_da_Federação,W80
+2005,CE,0,Unidade_da_Federação,W80
+2006,CE,2,Unidade_da_Federação,W80
+2007,CE,1,Unidade_da_Federação,W80
+2008,CE,3,Unidade_da_Federação,W80
+2009,CE,1,Unidade_da_Federação,W80
+2010,CE,0,Unidade_da_Federação,W80
+2011,CE,1,Unidade_da_Federação,W80
+2012,CE,0,Unidade_da_Federação,W80
+2013,CE,0,Unidade_da_Federação,W80
+2014,CE,1,Unidade_da_Federação,W80
+2015,CE,0,Unidade_da_Federação,W80
+2016,CE,1,Unidade_da_Federação,W80
+2017,CE,0,Unidade_da_Federação,W80
+2018,CE,1,Unidade_da_Federação,W80
+2019,CE,1,Unidade_da_Federação,W80
+2020,CE,0,Unidade_da_Federação,W80
+2021,CE,1,Unidade_da_Federação,W80
+2022,CE,0,Unidade_da_Federação,W80
+2023,CE,2,Unidade_da_Federação,W80
+2024,CE,0,Unidade_da_Federação,W80
+2025,CE,0,Unidade_da_Federação,W80
+2000,RN,0,Unidade_da_Federação,W80
+2001,RN,0,Unidade_da_Federação,W80
+2002,RN,0,Unidade_da_Federação,W80
+2003,RN,0,Unidade_da_Federação,W80
+2004,RN,0,Unidade_da_Federação,W80
+2005,RN,0,Unidade_da_Federação,W80
+2006,RN,0,Unidade_da_Federação,W80
+2007,RN,0,Unidade_da_Federação,W80
+2008,RN,0,Unidade_da_Federação,W80
+2009,RN,0,Unidade_da_Federação,W80
+2010,RN,1,Unidade_da_Federação,W80
+2011,RN,0,Unidade_da_Federação,W80
+2012,RN,0,Unidade_da_Federação,W80
+2013,RN,0,Unidade_da_Federação,W80
+2014,RN,0,Unidade_da_Federação,W80
+2015,RN,0,Unidade_da_Federação,W80
+2016,RN,0,Unidade_da_Federação,W80
+2017,RN,0,Unidade_da_Federação,W80
+2018,RN,1,Unidade_da_Federação,W80
+2019,RN,0,Unidade_da_Federação,W80
+2020,RN,0,Unidade_da_Federação,W80
+2021,RN,0,Unidade_da_Federação,W80
+2022,RN,0,Unidade_da_Federação,W80
+2023,RN,0,Unidade_da_Federação,W80
+2024,RN,0,Unidade_da_Federação,W80
+2025,RN,0,Unidade_da_Federação,W80
+2000,PB,0,Unidade_da_Federação,W80
+2001,PB,1,Unidade_da_Federação,W80
+2002,PB,0,Unidade_da_Federação,W80
+2003,PB,0,Unidade_da_Federação,W80
+2004,PB,0,Unidade_da_Federação,W80
+2005,PB,0,Unidade_da_Federação,W80
+2006,PB,3,Unidade_da_Federação,W80
+2007,PB,0,Unidade_da_Federação,W80
+2008,PB,2,Unidade_da_Federação,W80
+2009,PB,0,Unidade_da_Federação,W80
+2010,PB,0,Unidade_da_Federação,W80
+2011,PB,0,Unidade_da_Federação,W80
+2012,PB,1,Unidade_da_Federação,W80
+2013,PB,0,Unidade_da_Federação,W80
+2014,PB,1,Unidade_da_Federação,W80
+2015,PB,1,Unidade_da_Federação,W80
+2016,PB,0,Unidade_da_Federação,W80
+2017,PB,1,Unidade_da_Federação,W80
+2018,PB,0,Unidade_da_Federação,W80
+2019,PB,0,Unidade_da_Federação,W80
+2020,PB,0,Unidade_da_Federação,W80
+2021,PB,0,Unidade_da_Federação,W80
+2022,PB,1,Unidade_da_Federação,W80
+2023,PB,0,Unidade_da_Federação,W80
+2024,PB,0,Unidade_da_Federação,W80
+2025,PB,0,Unidade_da_Federação,W80
+2000,PE,1,Unidade_da_Federação,W80
+2001,PE,0,Unidade_da_Federação,W80
+2002,PE,1,Unidade_da_Federação,W80
+2003,PE,0,Unidade_da_Federação,W80
+2004,PE,3,Unidade_da_Federação,W80
+2005,PE,2,Unidade_da_Federação,W80
+2006,PE,1,Unidade_da_Federação,W80
+2007,PE,1,Unidade_da_Federação,W80
+2008,PE,1,Unidade_da_Federação,W80
+2009,PE,2,Unidade_da_Federação,W80
+2010,PE,1,Unidade_da_Federação,W80
+2011,PE,0,Unidade_da_Federação,W80
+2012,PE,2,Unidade_da_Federação,W80
+2013,PE,0,Unidade_da_Federação,W80
+2014,PE,0,Unidade_da_Federação,W80
+2015,PE,3,Unidade_da_Federação,W80
+2016,PE,1,Unidade_da_Federação,W80
+2017,PE,1,Unidade_da_Federação,W80
+2018,PE,0,Unidade_da_Federação,W80
+2019,PE,2,Unidade_da_Federação,W80
+2020,PE,2,Unidade_da_Federação,W80
+2021,PE,1,Unidade_da_Federação,W80
+2022,PE,1,Unidade_da_Federação,W80
+2023,PE,1,Unidade_da_Federação,W80
+2024,PE,1,Unidade_da_Federação,W80
+2025,PE,1,Unidade_da_Federação,W80
+2000,AL,0,Unidade_da_Federação,W80
+2001,AL,0,Unidade_da_Federação,W80
+2002,AL,1,Unidade_da_Federação,W80
+2003,AL,0,Unidade_da_Federação,W80
+2004,AL,0,Unidade_da_Federação,W80
+2005,AL,0,Unidade_da_Federação,W80
+2006,AL,1,Unidade_da_Federação,W80
+2007,AL,0,Unidade_da_Federação,W80
+2008,AL,0,Unidade_da_Federação,W80
+2009,AL,1,Unidade_da_Federação,W80
+2010,AL,1,Unidade_da_Federação,W80
+2011,AL,0,Unidade_da_Federação,W80
+2012,AL,0,Unidade_da_Federação,W80
+2013,AL,0,Unidade_da_Federação,W80
+2014,AL,0,Unidade_da_Federação,W80
+2015,AL,0,Unidade_da_Federação,W80
+2016,AL,0,Unidade_da_Federação,W80
+2017,AL,0,Unidade_da_Federação,W80
+2018,AL,0,Unidade_da_Federação,W80
+2019,AL,0,Unidade_da_Federação,W80
+2020,AL,0,Unidade_da_Federação,W80
+2021,AL,0,Unidade_da_Federação,W80
+2022,AL,0,Unidade_da_Federação,W80
+2023,AL,0,Unidade_da_Federação,W80
+2024,AL,0,Unidade_da_Federação,W80
+2025,AL,0,Unidade_da_Federação,W80
+2000,SE,0,Unidade_da_Federação,W80
+2001,SE,1,Unidade_da_Federação,W80
+2002,SE,0,Unidade_da_Federação,W80
+2003,SE,0,Unidade_da_Federação,W80
+2004,SE,0,Unidade_da_Federação,W80
+2005,SE,0,Unidade_da_Federação,W80
+2006,SE,0,Unidade_da_Federação,W80
+2007,SE,0,Unidade_da_Federação,W80
+2008,SE,0,Unidade_da_Federação,W80
+2009,SE,1,Unidade_da_Federação,W80
+2010,SE,0,Unidade_da_Federação,W80
+2011,SE,0,Unidade_da_Federação,W80
+2012,SE,0,Unidade_da_Federação,W80
+2013,SE,1,Unidade_da_Federação,W80
+2014,SE,0,Unidade_da_Federação,W80
+2015,SE,1,Unidade_da_Federação,W80
+2016,SE,0,Unidade_da_Federação,W80
+2017,SE,0,Unidade_da_Federação,W80
+2018,SE,0,Unidade_da_Federação,W80
+2019,SE,0,Unidade_da_Federação,W80
+2020,SE,0,Unidade_da_Federação,W80
+2021,SE,2,Unidade_da_Federação,W80
+2022,SE,0,Unidade_da_Federação,W80
+2023,SE,1,Unidade_da_Federação,W80
+2024,SE,0,Unidade_da_Federação,W80
+2025,SE,0,Unidade_da_Federação,W80
+2000,BA,2,Unidade_da_Federação,W80
+2001,BA,1,Unidade_da_Federação,W80
+2002,BA,4,Unidade_da_Federação,W80
+2003,BA,1,Unidade_da_Federação,W80
+2004,BA,2,Unidade_da_Federação,W80
+2005,BA,4,Unidade_da_Federação,W80
+2006,BA,2,Unidade_da_Federação,W80
+2007,BA,1,Unidade_da_Federação,W80
+2008,BA,3,Unidade_da_Federação,W80
+2009,BA,1,Unidade_da_Federação,W80
+2010,BA,5,Unidade_da_Federação,W80
+2011,BA,2,Unidade_da_Federação,W80
+2012,BA,2,Unidade_da_Federação,W80
+2013,BA,2,Unidade_da_Federação,W80
+2014,BA,0,Unidade_da_Federação,W80
+2015,BA,1,Unidade_da_Federação,W80
+2016,BA,0,Unidade_da_Federação,W80
+2017,BA,0,Unidade_da_Federação,W80
+2018,BA,0,Unidade_da_Federação,W80
+2019,BA,0,Unidade_da_Federação,W80
+2020,BA,1,Unidade_da_Federação,W80
+2021,BA,1,Unidade_da_Federação,W80
+2022,BA,0,Unidade_da_Federação,W80
+2023,BA,1,Unidade_da_Federação,W80
+2024,BA,0,Unidade_da_Federação,W80
+2025,BA,4,Unidade_da_Federação,W80
+2000,MG,0,Unidade_da_Federação,W80
+2001,MG,3,Unidade_da_Federação,W80
+2002,MG,2,Unidade_da_Federação,W80
+2003,MG,1,Unidade_da_Federação,W80
+2004,MG,3,Unidade_da_Federação,W80
+2005,MG,2,Unidade_da_Federação,W80
+2006,MG,2,Unidade_da_Federação,W80
+2007,MG,3,Unidade_da_Federação,W80
+2008,MG,2,Unidade_da_Federação,W80
+2009,MG,2,Unidade_da_Federação,W80
+2010,MG,2,Unidade_da_Federação,W80
+2011,MG,1,Unidade_da_Federação,W80
+2012,MG,0,Unidade_da_Federação,W80
+2013,MG,2,Unidade_da_Federação,W80
+2014,MG,2,Unidade_da_Federação,W80
+2015,MG,1,Unidade_da_Federação,W80
+2016,MG,3,Unidade_da_Federação,W80
+2017,MG,0,Unidade_da_Federação,W80
+2018,MG,3,Unidade_da_Federação,W80
+2019,MG,2,Unidade_da_Federação,W80
+2020,MG,0,Unidade_da_Federação,W80
+2021,MG,1,Unidade_da_Federação,W80
+2022,MG,2,Unidade_da_Federação,W80
+2023,MG,0,Unidade_da_Federação,W80
+2024,MG,1,Unidade_da_Federação,W80
+2025,MG,2,Unidade_da_Federação,W80
+2000,ES,1,Unidade_da_Federação,W80
+2001,ES,0,Unidade_da_Federação,W80
+2002,ES,0,Unidade_da_Federação,W80
+2003,ES,1,Unidade_da_Federação,W80
+2004,ES,0,Unidade_da_Federação,W80
+2005,ES,0,Unidade_da_Federação,W80
+2006,ES,0,Unidade_da_Federação,W80
+2007,ES,0,Unidade_da_Federação,W80
+2008,ES,0,Unidade_da_Federação,W80
+2009,ES,1,Unidade_da_Federação,W80
+2010,ES,0,Unidade_da_Federação,W80
+2011,ES,0,Unidade_da_Federação,W80
+2012,ES,0,Unidade_da_Federação,W80
+2013,ES,0,Unidade_da_Federação,W80
+2014,ES,0,Unidade_da_Federação,W80
+2015,ES,0,Unidade_da_Federação,W80
+2016,ES,0,Unidade_da_Federação,W80
+2017,ES,0,Unidade_da_Federação,W80
+2018,ES,1,Unidade_da_Federação,W80
+2019,ES,0,Unidade_da_Federação,W80
+2020,ES,1,Unidade_da_Federação,W80
+2021,ES,0,Unidade_da_Federação,W80
+2022,ES,0,Unidade_da_Federação,W80
+2023,ES,0,Unidade_da_Federação,W80
+2024,ES,0,Unidade_da_Federação,W80
+2025,ES,0,Unidade_da_Federação,W80
+2000,RJ,1,Unidade_da_Federação,W80
+2001,RJ,1,Unidade_da_Federação,W80
+2002,RJ,2,Unidade_da_Federação,W80
+2003,RJ,1,Unidade_da_Federação,W80
+2004,RJ,1,Unidade_da_Federação,W80
+2005,RJ,1,Unidade_da_Federação,W80
+2006,RJ,0,Unidade_da_Federação,W80
+2007,RJ,0,Unidade_da_Federação,W80
+2008,RJ,1,Unidade_da_Federação,W80
+2009,RJ,0,Unidade_da_Federação,W80
+2010,RJ,1,Unidade_da_Federação,W80
+2011,RJ,0,Unidade_da_Federação,W80
+2012,RJ,0,Unidade_da_Federação,W80
+2013,RJ,2,Unidade_da_Federação,W80
+2014,RJ,2,Unidade_da_Federação,W80
+2015,RJ,0,Unidade_da_Federação,W80
+2016,RJ,1,Unidade_da_Federação,W80
+2017,RJ,0,Unidade_da_Federação,W80
+2018,RJ,1,Unidade_da_Federação,W80
+2019,RJ,0,Unidade_da_Federação,W80
+2020,RJ,1,Unidade_da_Federação,W80
+2021,RJ,0,Unidade_da_Federação,W80
+2022,RJ,0,Unidade_da_Federação,W80
+2023,RJ,1,Unidade_da_Federação,W80
+2024,RJ,1,Unidade_da_Federação,W80
+2025,RJ,2,Unidade_da_Federação,W80
+2000,SP,6,Unidade_da_Federação,W80
+2001,SP,7,Unidade_da_Federação,W80
+2002,SP,5,Unidade_da_Federação,W80
+2003,SP,7,Unidade_da_Federação,W80
+2004,SP,8,Unidade_da_Federação,W80
+2005,SP,8,Unidade_da_Federação,W80
+2006,SP,7,Unidade_da_Federação,W80
+2007,SP,4,Unidade_da_Federação,W80
+2008,SP,4,Unidade_da_Federação,W80
+2009,SP,5,Unidade_da_Federação,W80
+2010,SP,1,Unidade_da_Federação,W80
+2011,SP,4,Unidade_da_Federação,W80
+2012,SP,0,Unidade_da_Federação,W80
+2013,SP,4,Unidade_da_Federação,W80
+2014,SP,3,Unidade_da_Federação,W80
+2015,SP,5,Unidade_da_Federação,W80
+2016,SP,3,Unidade_da_Federação,W80
+2017,SP,3,Unidade_da_Federação,W80
+2018,SP,0,Unidade_da_Federação,W80
+2019,SP,3,Unidade_da_Federação,W80
+2020,SP,2,Unidade_da_Federação,W80
+2021,SP,4,Unidade_da_Federação,W80
+2022,SP,8,Unidade_da_Federação,W80
+2023,SP,5,Unidade_da_Federação,W80
+2024,SP,0,Unidade_da_Federação,W80
+2025,SP,4,Unidade_da_Federação,W80
+2000,PR,2,Unidade_da_Federação,W80
+2001,PR,1,Unidade_da_Federação,W80
+2002,PR,1,Unidade_da_Federação,W80
+2003,PR,3,Unidade_da_Federação,W80
+2004,PR,2,Unidade_da_Federação,W80
+2005,PR,4,Unidade_da_Federação,W80
+2006,PR,1,Unidade_da_Federação,W80
+2007,PR,2,Unidade_da_Federação,W80
+2008,PR,1,Unidade_da_Federação,W80
+2009,PR,1,Unidade_da_Federação,W80
+2010,PR,0,Unidade_da_Federação,W80
+2011,PR,1,Unidade_da_Federação,W80
+2012,PR,1,Unidade_da_Federação,W80
+2013,PR,2,Unidade_da_Federação,W80
+2014,PR,1,Unidade_da_Federação,W80
+2015,PR,1,Unidade_da_Federação,W80
+2016,PR,0,Unidade_da_Federação,W80
+2017,PR,1,Unidade_da_Federação,W80
+2018,PR,4,Unidade_da_Federação,W80
+2019,PR,1,Unidade_da_Federação,W80
+2020,PR,1,Unidade_da_Federação,W80
+2021,PR,1,Unidade_da_Federação,W80
+2022,PR,2,Unidade_da_Federação,W80
+2023,PR,0,Unidade_da_Federação,W80
+2024,PR,0,Unidade_da_Federação,W80
+2025,PR,0,Unidade_da_Federação,W80
+2000,SC,5,Unidade_da_Federação,W80
+2001,SC,0,Unidade_da_Federação,W80
+2002,SC,5,Unidade_da_Federação,W80
+2003,SC,4,Unidade_da_Federação,W80
+2004,SC,0,Unidade_da_Federação,W80
+2005,SC,0,Unidade_da_Federação,W80
+2006,SC,0,Unidade_da_Federação,W80
+2007,SC,1,Unidade_da_Federação,W80
+2008,SC,0,Unidade_da_Federação,W80
+2009,SC,0,Unidade_da_Federação,W80
+2010,SC,0,Unidade_da_Federação,W80
+2011,SC,0,Unidade_da_Federação,W80
+2012,SC,1,Unidade_da_Federação,W80
+2013,SC,2,Unidade_da_Federação,W80
+2014,SC,1,Unidade_da_Federação,W80
+2015,SC,0,Unidade_da_Federação,W80
+2016,SC,1,Unidade_da_Federação,W80
+2017,SC,1,Unidade_da_Federação,W80
+2018,SC,0,Unidade_da_Federação,W80
+2019,SC,0,Unidade_da_Federação,W80
+2020,SC,0,Unidade_da_Federação,W80
+2021,SC,1,Unidade_da_Federação,W80
+2022,SC,1,Unidade_da_Federação,W80
+2023,SC,1,Unidade_da_Federação,W80
+2024,SC,0,Unidade_da_Federação,W80
+2025,SC,1,Unidade_da_Federação,W80
+2000,RS,1,Unidade_da_Federação,W80
+2001,RS,2,Unidade_da_Federação,W80
+2002,RS,0,Unidade_da_Federação,W80
+2003,RS,0,Unidade_da_Federação,W80
+2004,RS,3,Unidade_da_Federação,W80
+2005,RS,1,Unidade_da_Federação,W80
+2006,RS,1,Unidade_da_Federação,W80
+2007,RS,2,Unidade_da_Federação,W80
+2008,RS,2,Unidade_da_Federação,W80
+2009,RS,0,Unidade_da_Federação,W80
+2010,RS,0,Unidade_da_Federação,W80
+2011,RS,0,Unidade_da_Federação,W80
+2012,RS,0,Unidade_da_Federação,W80
+2013,RS,3,Unidade_da_Federação,W80
+2014,RS,0,Unidade_da_Federação,W80
+2015,RS,4,Unidade_da_Federação,W80
+2016,RS,2,Unidade_da_Federação,W80
+2017,RS,0,Unidade_da_Federação,W80
+2018,RS,0,Unidade_da_Federação,W80
+2019,RS,1,Unidade_da_Federação,W80
+2020,RS,0,Unidade_da_Federação,W80
+2021,RS,2,Unidade_da_Federação,W80
+2022,RS,0,Unidade_da_Federação,W80
+2023,RS,0,Unidade_da_Federação,W80
+2024,RS,1,Unidade_da_Federação,W80
+2025,RS,1,Unidade_da_Federação,W80
+2000,MS,0,Unidade_da_Federação,W80
+2001,MS,2,Unidade_da_Federação,W80
+2002,MS,2,Unidade_da_Federação,W80
+2003,MS,1,Unidade_da_Federação,W80
+2004,MS,2,Unidade_da_Federação,W80
+2005,MS,1,Unidade_da_Federação,W80
+2006,MS,1,Unidade_da_Federação,W80
+2007,MS,1,Unidade_da_Federação,W80
+2008,MS,0,Unidade_da_Federação,W80
+2009,MS,1,Unidade_da_Federação,W80
+2010,MS,0,Unidade_da_Federação,W80
+2011,MS,0,Unidade_da_Federação,W80
+2012,MS,1,Unidade_da_Federação,W80
+2013,MS,2,Unidade_da_Federação,W80
+2014,MS,0,Unidade_da_Federação,W80
+2015,MS,2,Unidade_da_Federação,W80
+2016,MS,1,Unidade_da_Federação,W80
+2017,MS,0,Unidade_da_Federação,W80
+2018,MS,0,Unidade_da_Federação,W80
+2019,MS,0,Unidade_da_Federação,W80
+2020,MS,0,Unidade_da_Federação,W80
+2021,MS,0,Unidade_da_Federação,W80
+2022,MS,0,Unidade_da_Federação,W80
+2023,MS,0,Unidade_da_Federação,W80
+2024,MS,0,Unidade_da_Federação,W80
+2025,MS,1,Unidade_da_Federação,W80
+2000,MT,1,Unidade_da_Federação,W80
+2001,MT,0,Unidade_da_Federação,W80
+2002,MT,0,Unidade_da_Federação,W80
+2003,MT,1,Unidade_da_Federação,W80
+2004,MT,0,Unidade_da_Federação,W80
+2005,MT,0,Unidade_da_Federação,W80
+2006,MT,0,Unidade_da_Federação,W80
+2007,MT,1,Unidade_da_Federação,W80
+2008,MT,1,Unidade_da_Federação,W80
+2009,MT,1,Unidade_da_Federação,W80
+2010,MT,1,Unidade_da_Federação,W80
+2011,MT,0,Unidade_da_Federação,W80
+2012,MT,0,Unidade_da_Federação,W80
+2013,MT,0,Unidade_da_Federação,W80
+2014,MT,0,Unidade_da_Federação,W80
+2015,MT,0,Unidade_da_Federação,W80
+2016,MT,0,Unidade_da_Federação,W80
+2017,MT,0,Unidade_da_Federação,W80
+2018,MT,1,Unidade_da_Federação,W80
+2019,MT,0,Unidade_da_Federação,W80
+2020,MT,1,Unidade_da_Federação,W80
+2021,MT,2,Unidade_da_Federação,W80
+2022,MT,0,Unidade_da_Federação,W80
+2023,MT,1,Unidade_da_Federação,W80
+2024,MT,0,Unidade_da_Federação,W80
+2025,MT,0,Unidade_da_Federação,W80
+2000,GO,1,Unidade_da_Federação,W80
+2001,GO,1,Unidade_da_Federação,W80
+2002,GO,5,Unidade_da_Federação,W80
+2003,GO,1,Unidade_da_Federação,W80
+2004,GO,0,Unidade_da_Federação,W80
+2005,GO,1,Unidade_da_Federação,W80
+2006,GO,1,Unidade_da_Federação,W80
+2007,GO,0,Unidade_da_Federação,W80
+2008,GO,1,Unidade_da_Federação,W80
+2009,GO,2,Unidade_da_Federação,W80
+2010,GO,1,Unidade_da_Federação,W80
+2011,GO,0,Unidade_da_Federação,W80
+2012,GO,0,Unidade_da_Federação,W80
+2013,GO,0,Unidade_da_Federação,W80
+2014,GO,2,Unidade_da_Federação,W80
+2015,GO,2,Unidade_da_Federação,W80
+2016,GO,2,Unidade_da_Federação,W80
+2017,GO,3,Unidade_da_Federação,W80
+2018,GO,0,Unidade_da_Federação,W80
+2019,GO,3,Unidade_da_Federação,W80
+2020,GO,1,Unidade_da_Federação,W80
+2021,GO,1,Unidade_da_Federação,W80
+2022,GO,1,Unidade_da_Federação,W80
+2023,GO,0,Unidade_da_Federação,W80
+2024,GO,1,Unidade_da_Federação,W80
+2025,GO,0,Unidade_da_Federação,W80
+2000,DF,4,Unidade_da_Federação,W80
+2001,DF,2,Unidade_da_Federação,W80
+2002,DF,3,Unidade_da_Federação,W80
+2003,DF,5,Unidade_da_Federação,W80
+2004,DF,4,Unidade_da_Federação,W80
+2005,DF,1,Unidade_da_Federação,W80
+2006,DF,4,Unidade_da_Federação,W80
+2007,DF,0,Unidade_da_Federação,W80
+2008,DF,0,Unidade_da_Federação,W80
+2009,DF,1,Unidade_da_Federação,W80
+2010,DF,0,Unidade_da_Federação,W80
+2011,DF,0,Unidade_da_Federação,W80
+2012,DF,0,Unidade_da_Federação,W80
+2013,DF,0,Unidade_da_Federação,W80
+2014,DF,0,Unidade_da_Federação,W80
+2015,DF,0,Unidade_da_Federação,W80
+2016,DF,0,Unidade_da_Federação,W80
+2017,DF,1,Unidade_da_Federação,W80
+2018,DF,0,Unidade_da_Federação,W80
+2019,DF,0,Unidade_da_Federação,W80
+2020,DF,0,Unidade_da_Federação,W80
+2021,DF,0,Unidade_da_Federação,W80
+2022,DF,1,Unidade_da_Federação,W80
+2023,DF,0,Unidade_da_Federação,W80
+2024,DF,2,Unidade_da_Federação,W80
+2025,DF,0,Unidade_da_Federação,W80

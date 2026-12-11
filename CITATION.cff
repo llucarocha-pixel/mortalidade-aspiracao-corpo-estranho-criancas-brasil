@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Se usar estes dados ou este código, cite o artigo e este repositório."
+title: "Mortalidade por aspiração de alimentos e objetos em crianças de 1 a 9 anos no Brasil, 2000-2025: dados e código"
+authors:
+  - family-names: "[SOBRENOME]"
+    given-names: "[NOME]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+keywords:
+  - aspiração de corpo estranho
+  - mortalidade infantil
+  - DATASUS
+  - joinpoint
